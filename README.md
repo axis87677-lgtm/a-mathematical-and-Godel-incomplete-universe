@@ -4,6 +4,7 @@
 Go here for more better details it's what I ground finite and physical configurations in
 - [The Physical Finite Predicate](https://github.com/axis87677-lgtm/the-physical-finite-predicate/blob/main/README.md)
 - [The Physical Configuration Predicate](https://github.com/axis87677-lgtm/The-physical-configuration-Predicate/blob/main/README.md)
+---
 
 Lean 4 is the object language. It is used only to lock the inferences. The English argument is the metalanguage. It takes facts, or what science treats as true, plus other empirical material, and draws logical deductions from them to establish the premises. Those English deductions are the content of the argument. Once the premises are stated, each one is declared as an axiom in Lean. The conclusion is then written as a theorem that simply collects the axioms. Lean checks, by formal syntactic rules alone, that the conclusion follows from those axioms with no missing steps.
 
