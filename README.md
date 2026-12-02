@@ -71,16 +71,11 @@ An effective method must meet four conditions:
 1. **It is set out in a finite number of exact instructions, each expressed by a finite number of symbols.**
 
    
-   The physical configurations of a quantum system (an electron’s spin pointing up or down, a photon’s polarization, an atom sitting at a low energy level or a high energy level, the vacuum) are discrete: each configuration is a separate, finite physical state.
-
-A continuous amplitude is not an infinite string of decimal symbols; it is one single physical configuration—one magnitude, one fact about the system. The mathematical description of that amplitude is a human tool, but physically, it is a single, finite state.
-
-The transitions between these states are fixed by the physical laws. These configurations and the fixed laws that transition them are the instructions. Zero is a finite number, so the vacuum or ground configuration (
-∣
-0
-⟩
-∣0⟩) is a finite instruction. The entire physical system acts mechanically.
-
+   The physical configurations of a quantum system (an electron’s spin pointing up or down, a photon’s polarization, an atom sitting at a low energy level or a high energy level, the vacuum) are discrete: 
+   
+   each configuration is a separate, finite physical state.A continuous amplitude is not an infinite string of decimal symbols. It is one single physical magnitude — one fact about the system at that location. The infinite decimal expansion is only the mathematical description we use; it is not present in the physical configuration. The infinite whole of the field does not perform the interaction. Only a finite constituent of the field interacts, and it does so locally: it couples only to what is in its immediate finite region, through the local coupling or the boundary that defines that patch. The procedural step is therefore combinatorial and finite — one finite local configuration interacting with the next.
+   
+   No infinite object executes an infinite procedure.The transitions between these states are fixed by the physical laws. These configurations and the fixed laws that transition them are the instructions. Zero is a finite number, so the vacuum or ground configuration (|0⟩) is a finite instruction. The entire physical system acts mechanically.
 
 2. **It produces the result in a finite number of steps.**
 
