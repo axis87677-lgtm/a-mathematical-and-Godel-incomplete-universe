@@ -197,7 +197,7 @@ The universe satisfies every one of those conditions. Reality in fact has more t
 
 # Conclusion:
 
-The universe is a mathematical and formal system that is physically Gödel-incomplete.
+The universe is a mathematical and formal system that is physically Gödel-incomplete. and conciousness is something more
 
 
 ---
