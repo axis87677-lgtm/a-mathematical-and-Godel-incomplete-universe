@@ -1,0 +1,61 @@
+namespace ConsciousnessExternal
+
+open Classical
+
+axiom Universe : Type
+axiom is_consistent : Universe → Prop
+axiom is_G2_incomplete : Universe → Prop
+axiom mechanical_structure : Type
+axiom proves_consistency_via : mechanical_structure → Universe → Prop
+
+axiom HumanReasoner : Type
+axiom Consciousness : Type
+axiom part_of : Consciousness → HumanReasoner → Prop
+axiom origin_unaccounted : Consciousness → Prop
+axiom is_external_to : Type → Type → Prop
+axiom is_physical : Consciousness → Prop
+axiom is_non_mechanical : Consciousness → Prop
+
+axiom theUniverse : Universe
+
+axiom reality_classical : is_consistent theUniverse
+axiom universe_G2 : is_G2_incomplete theUniverse
+axiom consistency_proved_internally : is_consistent theUniverse
+
+axiom G2_blocks_mechanical :
+  is_G2_incomplete theUniverse →
+  ¬ ∃ m : mechanical_structure, proves_consistency_via m theUniverse
+
+axiom reasoner_external (r : HumanReasoner) :
+  is_external_to HumanReasoner mechanical_structure
+
+axiom only_consciousness_unaccounted
+  (r : HumanReasoner) (c : Consciousness) :
+  part_of c r → origin_unaccounted c →
+  is_external_to Consciousness mechanical_structure
+
+axiom mechanical_would_be_subject_to_G2 (c : Consciousness) :
+  ¬ is_non_mechanical c →
+  ∃ m : mechanical_structure, proves_consistency_via m theUniverse
+
+axiom consciousness_physical (c : Consciousness) : is_physical c
+
+theorem consciousness_is_external_nonmechanical
+  (r : HumanReasoner) (c : Consciousness)
+  (hpart : part_of c r)
+  (hunacc : origin_unaccounted c) :
+  is_external_to Consciousness mechanical_structure ∧
+  is_non_mechanical c ∧
+  is_physical c :=
+by
+  have hG2 := universe_G2
+  have hblock := G2_blocks_mechanical hG2
+  have hext := only_consciousness_unaccounted r c hpart hunacc
+  have hnonmech : is_non_mechanical c := by
+    apply byContradiction
+    intro hmech
+    have hcontra := mechanical_would_be_subject_to_G2 c hmech
+    exact hblock hcontra
+  exact ⟨hext, hnonmech, consciousness_physical c⟩
+
+end ConsciousnessExternal
