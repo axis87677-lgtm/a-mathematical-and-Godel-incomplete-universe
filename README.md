@@ -197,8 +197,7 @@ The universe satisfies every one of those conditions. Reality in fact has more t
 
 # Conclusion:
 
-The universe is a mathematical and formal system that is physically Gödel-incomplete. and consciousness external
-
+The universe is a mathematical and formal system that is physically Gödel-incomplete, and consciousness is external to the mechanical structure (non-mechanical in some way) while remaining physical.
 
 ---
 
