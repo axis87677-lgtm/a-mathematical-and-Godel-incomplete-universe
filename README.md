@@ -154,17 +154,23 @@ Because the four conditions are satisfied by the dynamics of quantum systems, th
 
 ## Premise 2
 
-QTM instantiates the primitives of QM and maps them. Because of P1, QM is math, so QTM instantiates that math. Therefore reality itself is a formal system. To deny this you would have to deny P1 or deny that QTM is a formal system.
+Physical QTM systems use various things for their alphabets. In this case the ones instantiated in reality use physical basis states as their symbols and thereby instantiate the primitives of a Post formal system. Because of P1 those processes are mathematical. Because everything is physical there is no abstract realm and therefore no category error in identifying the formal system with the physical processes of reality. Therefore reality itself is a formal system. To deny this you would have to deny P1 or deny that a system whose alphabet consists of physical basis states, whose initial string is a physical state, and whose production rules are a physical Hamiltonian and unitary is a formal system.
 
 ### The Pure Physical Realization of (A, I, R)
 
 By stripping away any lingering classical "tape/symbol" idealization:
 
-- **Alphabet (A):** The alphabet is the set of actual, physical basis states of the quantum system — e.g., spin states, polarization states, discrete energy levels. These basis states are quantum states (QTM uses them as its alphabet). No abstract symbols are required: the physical matter/energy configurations are the alphabet, just as the tape in a Turing machine idealizes the physical markings of the machine. Under P1’s physical reading, the quantum state is the symbol for the Church–Turing predicate. And since QM’s transition functions are Turing-computable (P1), those symbols are mathematical.
+- **Alphabet (A):** The alphabet is the set of actual, physical basis states of the quantum system — e.g., spin states, polarization states, discrete energy levels. These basis states are quantum states (in this case the physical processes use them as their alphabet). No abstract symbols are required: the physical matter/energy configurations are the alphabet, just as the tape in a Turing machine idealizes the physical markings of the machine. Under P1’s physical reading, the quantum state is the symbol for the Church–Turing predicate. And since QM’s transition functions are Turing-computable (P1), those symbols are mathematical.
 - **Initial Strings (I):** The concrete initial state vector of the closed quantum system (the universe).
 - **Production Rules (R):** The physical Hamiltonian and resulting unitary evolution operator (`U(t) = e^{-iHt/ℏ}`), which physically drives the state transitions mechanically, natively, and without human intervention.
 
 **Clarification on the alphabet.** The alphabet is the set of physical basis states of the system — spin up/down, polarization states, discrete energy levels. These are physical configurations, not abstract marks. No separate symbol layer is introduced: the physical configuration is the symbol. The initial string is the concrete initial state. The production rules are the Hamiltonian and the unitary evolution operator, which drive transitions mechanically. This is the same reading used in P1: state = symbol, transition = rule.
+
+Because there is no abstract realm, the symbols are physical configurations. In Turing’s *On Computable Numbers, with an Application to the Entscheidungsproblem* the machine’s transitions are dictated by the configuration (m-configuration + scanned symbol). Reality supplies exactly that structure: the physical basis states function as the scanned symbols, and together with the unitary evolution they dictate the next physical configuration. The transition is therefore configuration-to-configuration under the dynamical rule, with no non-physical remainder.
+
+> “The possible behaviour of the machine at any moment is determined by the m-configuration (`q_n`) and the scanned symbol (`S(r)`). This pair (`q_n`, `S(r)`) will be called the ‘configuration’: thus the configuration determines the possible behaviour of the machine.”
+>
+> — A. M. Turing, *On Computable Numbers, with an Application to the Entscheidungsproblem* (1936), §1
 
 **Derivability in a Post system is reachability by rewriting.** A state transition is therefore a derivation. The theorems are the reachable states. No separate "proof layer" is needed above the physics: the rewriting *is* the derivation, and no truth-valuation or human interpretation is involved. A string is derivable if the rules can reach it from the initial strings. That is exactly what a quantum transition is: reachability of one physical configuration from another under the dynamical rule.
 
