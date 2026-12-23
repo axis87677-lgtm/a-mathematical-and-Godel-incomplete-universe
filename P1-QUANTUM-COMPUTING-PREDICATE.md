@@ -2,301 +2,777 @@
 
 ## Mathematical Operations Instantiated in Reality
 
-**When a quantum computer performs an arithmetic operation, that operation already occurs in physical reality.** The evolution of the physical system does the work. A second system with the same relevant dynamics and the same physical roles for its inputs and outputs performs the same operation, even if nobody observes it.
+The Turing Predicate establishes, under P1, that the relevant quantum processes within a conscious agent's physically accessible reality implement Turing-computable mathematical functions.
 
-This step of P1 uses the Physical Configuration Predicate and the Physical Finite Predicate.
+The Quantum Computing Predicate identifies **which mathematical operations those physical processes perform through their natural dynamics.**
+
+The mathematical operations examined here are those used in Peano arithmetic. The purpose of this predicate is to establish their physical implementation through quantum processes.
+
+This predicate takes the following predicates as given:
+
+- The Physical Configuration Predicate
+- The Physical Finite Predicate
+- The Turing Predicate
 
 ---
 
-## 1. The Same Physical Process
+## 1. The Physical Identity of Mathematical Operations
 
-Keep $Q$ for a single run, as in the Turing predicate. Let $C$ denote the physical setup that can carry out such runs, and let $f$ be the mathematical operation being tested.
+When a quantum computer performs a mathematical operation, that operation already occurs in physical reality.
 
-- $QC(C)$ means that $C$ is a physically operating quantum computer.
-- $Physical(C)$ has the meaning given by the Physical Configuration Predicate.
-- $Performs(C,f)$ means that the dynamics of $C$ produce the prescribed result of $f$ across its stated input domain. Section 2 gives the exact test.
+The physical configurations supply the inputs. The physical dynamics execute the transformation. The resulting physical configurations carry the output.
 
-Define the occurrence of an operation in reality by
+The mathematical operation is performed through the natural behaviour of the physical system.
 
-$$
-Occurs(f) \iff \exists C\,[Physical(C)\land Performs(C,f)].
-$$
+Under the Physical Configuration Predicate, the entire computation consists of physical configurations and physical configuration-to-configuration transitions.
 
-**The quantum-computing claim is**
+The physical process executing the mathematical operation and the computation itself are the same physical occurrence under their specified physical roles.
+
+This follows from the law of identity.
 
 $$
-P1_{QC} \iff \forall f\,
-\Big[(\exists C\,[QC(C)\land Performs(C,f)])\Rightarrow Occurs(f)\Big].
+A=A
+$$
+
+Wherever the same physical dynamics occur with the same physical input and output roles, the same mathematical operation occurs.
+
+The presence of a quantum computer, human observer or artificial machine does not determine the mathematical identity of the operation. Its physical transformation determines which operation it performs.
+
+---
+
+## 2. The Predicate
+
+Let:
+
+- $Q$ = an individual quantum computation or interaction.
+- $C$ = a physically operating quantum computing system.
+- $R$ = a physical system being evaluated.
+- $f$ = the mathematical function being performed.
+- $QC(C)$ = $C$ is a physically operating quantum computer.
+- $Physical(C)$ = $C$ satisfies the Physical Configuration Predicate.
+- $Performs(C,f)$ = the physical dynamics of $C$ implement the mathematical function $f$.
+- $Occurs(f)$ = the mathematical operation $f$ physically occurs in reality.
+
+The occurrence of a mathematical operation in physical reality is defined by
+
+$$
+Occurs(f)\iff
+\exists C\,[Physical(C)\land Performs(C,f)].
+$$
+
+### The Quantum Computing Predicate
+
+$$
+P1_{QC}\iff
+\forall f\,
+\Big[
+(\exists C\,[QC(C)\land Performs(C,f)])
+\Rightarrow Occurs(f)
+\Big].
 $$
 
 ### Proof
 
-Take the computer $C$ that performs $f$. By the meaning of $QC$, this very $C$ is physical. It therefore satisfies both conditions in $Occurs(f)$. The same physical process witnesses both claims. No second device or observer is required. $\square$
+Suppose a quantum computer $C$ performs a mathematical operation $f$.
 
-Identity enters here because the process called “the computation” and the process called “the physical evolution of this computer” are the same occurrence under P1's physical-role account.
+By definition, the quantum computer is a physical system.
+
+$$
+QC(C)\Rightarrow Physical(C).
+$$
+
+Therefore,
+
+$$
+QC(C)\land Performs(C,f)
+\Rightarrow
+Physical(C)\land Performs(C,f).
+$$
+
+Consequently,
+
+$$
+\boxed{Occurs(f)}
+$$
+
+The physical process executing the computation establishes the physical occurrence of the mathematical operation.
+
+$\square$
 
 ---
 
-## 2. What It Means for the Dynamics to Perform an Operation
+## 3. Identifying the Mathematical Function Performed
 
-Fix a nonempty input domain $X$, an output domain $Y$ and a function $f:X\to Y$. For exact arithmetic, let
+Let $X$ be the input domain, $Y$ the output domain and $f:X\to Y$ the mathematical function being examined.
 
-- $E_C(x)$ be the physical input configuration for $x$, with work registers in a fixed starting state.
-- $U_C$ be the unitary evolution up to the specified output stage.
-- $D_C$ give the value reliably carried by the output register. For a state with no definite readout, set $D_C=\bot$, with $\bot\notin Y$.
+Let:
 
-Physical preparation and downstream couplings fix the input and output conventions in advance. The readout reports the value already present in the designated output register.
+- $E_C(x)$ = the physical configuration encoding input $x$.
+- $U_C$ = the physical unitary evolution of the quantum system.
+- $D_C$ = the physical readout of the resulting configuration.
+
+The input and output roles are fixed by the physical configurations and their couplings.
+
+A physical system performs the mathematical function $f$ if and only if
 
 $$
 Performs(C,f)\iff
-\forall x\in X,\quad D_C(U_C E_C(x))=f(x).
+\forall x\in X,\quad
+D_C(U_CE_C(x))=f(x).
 $$
 
-Here $D_C$ describes what the output would yield with certainty under the fixed readout.
+The physical evolution produces the transformation identified by the mathematical function.
 
-A human need never perform that readout. A subsequent physical process could use the output directly. One run $Q$ gives one value of $f$. The same rule across the input domain identifies the operation.
+A human observer does not produce the arithmetic result by observing it. The result is already physically carried by the resulting configuration.
+
+A subsequent physical interaction can use that configuration directly as its input.
+
+Under the Turing Predicate, the relevant effective methods implement mathematical functions. The present predicate identifies those functions through the physical transformations they perform.
 
 ---
 
-## 3. The Same Operation in Another Physical System
+## 4. The Same Mathematical Operation Outside Quantum Computers
 
-Let $R$ be a second physical system, possibly one that occurs without engineering. Let $V$ be a fixed, reversible correspondence between the relevant physical configurations of $C$ and $R$. It must preserve how the inputs and outputs function in each system. For identical registers, $V$ can be the identity.
+Quantum computers operate through the physical dynamics of quantum mechanics.
 
-The precise sense of “same dynamics” needed for this argument is
+Those same quantum mechanical dynamics also occur naturally outside quantum computers.
+
+Where the relevant physical transformations and physical roles are identical, the mathematical operation performed is identical.
+
+Let $R$ be a physical system occurring outside a quantum computer.
+
+Let $V$ be a reversible correspondence between the relevant physical configurations of $C$ and $R$, preserving their physical input and output roles.
+
+### Identity of Physical Dynamics
 
 $$
 \begin{aligned}
-Match(C,R,V)\iff{}&
-E_R=V E_C \\
-&\land U_R V=V U_C \\
-&\land D_R V=D_C.
+SameDynamics(C,R,V)\iff{}&
+E_R=VE_C\\
+&\land U_RV=VU_C\\
+&\land D_RV=D_C.
 \end{aligned}
 $$
 
-These equalities apply on the relevant inputs and states. They say that corresponding inputs evolve into corresponding outputs with the same physical meaning. The systems may differ elsewhere.
+Where:
+
+- $E_R=VE_C$ establishes corresponding physical inputs.
+- $U_RV=VU_C$ establishes corresponding physical transformations.
+- $D_RV=D_C$ establishes corresponding physical outputs.
+
+The resulting implication is
 
 $$
-Performs(C,f)\land Match(C,R,V)\Rightarrow Performs(R,f).
+Performs(C,f)\land SameDynamics(C,R,V)
+\Rightarrow Performs(R,f).
 $$
 
 ### Proof
 
-For any allowed input $x$,
+For every permitted input $x$,
 
 $$
 \begin{aligned}
 D_R(U_RE_R(x))
-&=D_R(U_R V E_C(x)) \\
-&=D_R(V U_C E_C(x)) \\
-&=D_C(U_C E_C(x)) \\
+&=D_R(U_RVE_C(x))\\
+&=D_R(VU_CE_C(x))\\
+&=D_C(U_CE_C(x))\\
 &=f(x).
 \end{aligned}
 $$
 
-Since the input was arbitrary, $R$ performs $f$ throughout the stated domain. $\square$
+Therefore,
 
-### Transfer to Nature
+$$
+\boxed{Performs(R,f)}
+$$
 
-Whenever a naturally occurring system $R$ satisfies $Match(C,R,V)$, its own dynamics perform the same operation $f$ outside the quantum computer.
+Since the physical dynamics perform the same transformation across the corresponding inputs and outputs, the same mathematical operation occurs.
+
+$\square$
+
+### Physical Consequence
+
+The mathematical operation retains its identity wherever its implementing physical dynamics occur under the same physical roles.
+
+This applies independently of whether the physical process occurs inside a quantum computer, within a naturally occurring quantum system or without a conscious observer.
 
 ---
 
-## 4. Addition as a Concrete Test
+## 5. The Mathematical Operations of Peano Arithmetic
 
-For nonnegative $n$-bit inputs and an initially blank $(n+1)$-bit output register, consider the action
+The arithmetic operations examined in this predicate are those underlying Peano arithmetic, together with their associated operations.
 
-$$
-U_{+}|a,b,0\rangle=|a,b,a+b\rangle.
-$$
+| Quantum Mechanical Operation | Arithmetic Operation |
+|---|---|
+| Vacuum occupation state | Zero |
+| Creation acting on a definite occupation state | Successor |
+| Annihilation acting on a positive definite occupation state | Predecessor |
+| Quantum addition dynamics acting across superposed inputs | Addition |
+| Products of number observables on tensor-product states | Multiplication of occupation numbers |
+| Repeated application of unitary evolution | Iteration |
 
-The extra output bit accommodates the largest sum. On all register states a reversible extension writes $(z+a+b)\bmod 2^{n+1}$ over $z$ while retaining both inputs. Subtraction recovers the initial $z$, so the map permutes the basis states and extends linearly to a unitary.
-
-For $n=2$, on input $|2,3,0\rangle$ the dynamics place $5$ in the output register. A reader can then use the $5$ without doing the addition.
-
-### How the Gates Produce the Sum
-
-Take one-bit inputs $a,b$ and two blank output bits. Two controlled flips, one controlled by $a$ and one by $b$, write $a\oplus b$ into the low bit. A flip controlled jointly by $a$ and $b$ writes $ab$ into the high bit. Together the two bits carry
-
-$$
-2ab+(a\oplus b)=a+b.
-$$
-
-For $a=b=1$, the low bit flips twice and the high bit flips once. The output is binary $10$, which is $2$. The physical transitions have already produced the sum before anyone reads it.
-
-For the general adder, the action on a superposition of inputs follows by linearity.
-
-$$
-U_{+}\sum_{a,b}\alpha_{ab}|a,b,0\rangle
-=\sum_{a,b}\alpha_{ab}|a,b,a+b\rangle.
-$$
-
-The adder writes the sum for each input pair while preserving the amplitudes of the superposition.
+These operations are identified through the mathematical transformations physically performed by the corresponding quantum processes.
 
 ---
 
-## 5. What Would Falsify the Operation Claim?
+## 6. Zero
 
-For a specified system and fixed input and readout conventions, the negation is
+The vacuum state of a bosonic mode possesses an occupation number of zero.
+
+Let $N$ be the number operator.
 
 $$
-\neg Performs(R,f)\iff
-\exists x\in X,\quad D_R(U_R E_R(x))\ne f(x).
+N|n\rangle=n|n\rangle.
 $$
 
-The negation holds exactly when at least one allowed input produces a readout different from $f(x)$, including an undefined readout $D_R=\bot$.
+For the vacuum state,
+
+$$
+N|0\rangle=0|0\rangle.
+$$
+
+The occupation number of the vacuum therefore physically realises the numerical value zero.
+
+$$
+\boxed{Z=0}
+$$
+
+The physical configuration supplies the initial numerical value from which successive occupation numbers can be obtained.
 
 ---
 
-## 6. The Arithmetic Operations in P1
+## 7. Successor
 
-P1 asks which arithmetic operations the physical dynamics perform. An operation is identified by what it does across its allowed inputs. For example, a system performs successor if a physical input carrying $a$ leads to an output carrying $a+1$ for every allowed $a$.
-
-Let $A_n=\{0,\ldots,2^n-1\}$ for $n\ge 1$. Let $\mathcal O_n$ be the set of the following functions on inputs from $A_n$, with the stated restrictions. The last column gives sufficient space for an exact result in a blank binary register.
-
-| Operation | Output | Output bits |
-|:---|:---:|:---:|
-| Zero | $Z(a)=0$ | $1$ |
-| Successor | $S(a)=a+1$ | $n+1$ |
-| Predecessor on positive inputs | $P(a)=a-1$ for $a>0$ | $n$ |
-| Addition | $A(a,b)=a+b$ | $n+1$ |
-| Multiplication | $M(a,b)=ab$ | $2n$ |
-| Iteration of successor | $S^k(a)=a+k$ for $k\in A_n$ | $n+1$ |
-
-Write $C\preceq R$ when $C$ is a physical setup within $R$, possibly $R$ itself. The predicate for the presence of these operations in $R$ is
+The creation operator acts upon a definite bosonic occupation state according to
 
 $$
-ArithmeticOps(R,n)\iff
-\forall f\in\mathcal O_n\ \exists C\preceq R,\quad Performs(C,f).
+\hat a^\dagger|n\rangle
+=\sqrt{n+1}\,|n+1\rangle.
 $$
 
-Different physical setups can perform different operations. Since $S^k(a)=a+k$, the addition and iteration rows agree as functions of their two inputs. The predicate tests the output. Section 7 describes the extra condition for repeated physical steps.
-
-**The negation of the predicate is**
+Following successful creation, the resulting occupation number is
 
 $$
-\neg ArithmeticOps(R,n)\iff
-\exists f\in\mathcal O_n\ \forall C\preceq R,\quad \neg Performs(C,f).
+n\rightarrow n+1.
 $$
 
-For a proposed width $n$, one missing operation defeats the collection claim. A claim covering every finite input width requires $\forall n\ge 1,\ ArithmeticOps(R,n)$.
-
-### How the Dynamics Can Produce Those Values
-
-For each function in the table, let $x$ collect its inputs and let $w$ be the specified output width. A reversible implementation can act as follows.
+The corresponding mathematical function is
 
 $$
-U_f|x,z\rangle=|x,(z+f(x))\bmod 2^w\rangle.
+\boxed{S(n)=n+1}
 $$
 
-For each fixed $x$, subtraction of $f(x)$ modulo $2^w$ recovers $z$. The map therefore permutes the basis states and extends to a unitary. With $z=0$, the output is exactly $f(x)$ because the chosen width holds the result. For predecessor the map can leave the register unchanged on the unused input $a=0$.
+The occupation number physically increases by one through the quantum process.
 
-This construction specifies a unitary for each operation. To verify a physical implementation, check that its evolution has this action on the specified inputs. Section 3 then transfers the operation to any matching system, including a naturally occurring one.
+Repeated successful creation produces the succession
 
-The operations fit together in the usual way wherever the registers accommodate the intermediate values.
+$$
+0\rightarrow1\rightarrow2\rightarrow3\rightarrow\cdots
+$$
+
+Each individual occurrence implements the successor transformation of the occupation number.
+
+---
+
+## 8. Predecessor
+
+The annihilation operator acts upon a positive definite occupation state according to
+
+$$
+\hat a|n\rangle
+=\sqrt n\,|n-1\rangle,
+\qquad n>0.
+$$
+
+Following successful annihilation, the resulting occupation number is
+
+$$
+n\rightarrow n-1.
+$$
+
+The corresponding mathematical function is
+
+$$
+\boxed{P(n)=n-1,\qquad n>0}
+$$
+
+The physical process decreases the occupation number by one.
+
+At the vacuum state,
+
+$$
+\hat a|0\rangle=0.
+$$
+
+The creation and annihilation operations therefore supply the successor and predecessor transformations of their respective occupation numbers.
+
+Arithmetic addition and subtraction of individual quanta of motion have also been experimentally implemented through controlled quantum interactions.
+
+See [Um et al., Realization of Near-Deterministic Arithmetic Operations and Quantum State Engineering](https://arxiv.org/abs/1506.07268).
+
+---
+
+## 9. Addition
+
+Addition occurs within quantum mechanics through the addition of state vectors, the addition of physical observables and quantum dynamics implementing arithmetic addition.
+
+### Superposition
+
+Quantum superposition satisfies
+
+$$
+|\psi\rangle
+=\alpha|\psi_1\rangle+\beta|\psi_2\rangle.
+$$
+
+The mathematical operation of vector addition occurs within the linear structure of quantum mechanics.
+
+### Addition of Occupation Numbers
+
+Consider two physical modes with definite occupation numbers $a$ and $b$.
+
+$$
+|a,b\rangle=|a\rangle\otimes|b\rangle.
+$$
+
+The total number operator is
+
+$$
+N_{\mathrm{total}}
+=N_A\otimes I+I\otimes N_B.
+$$
+
+Applying this operator gives
 
 $$
 \begin{aligned}
-A(a,0)&=a, & A(a,S(b))&=S(A(a,b)),\\
-M(a,0)&=0, & M(a,S(b))&=A(M(a,b),a).
+N_{\mathrm{total}}|a,b\rangle
+&=(N_A\otimes I+I\otimes N_B)|a,b\rangle\\
+&=(a+b)|a,b\rangle.
 \end{aligned}
 $$
 
-For example, $M(3,S(2))=M(3,3)=9$ and $A(M(3,2),3)=A(6,3)=9$. A multiplier and repeated addition can produce the same number through different physical transitions. To establish actual iteration, identify the repeated transitions as well as the final value.
+The resulting total occupation number is
+
+$$
+\boxed{A(a,b)=a+b}
+$$
+
+For example,
+
+$$
+a=2,\qquad b=3.
+$$
+
+Therefore,
+
+$$
+N_{\mathrm{total}}|2,3\rangle
+=5|2,3\rangle.
+$$
+
+The combined physical configuration possesses a total occupation number of five.
+
+### Arithmetic Addition in Quantum Computing
+
+A quantum addition operation physically implements
+
+$$
+U_+|a,b,0\rangle=|a,b,a+b\rangle.
+$$
+
+For example,
+
+$$
+U_+|2,3,0\rangle=|2,3,5\rangle.
+$$
+
+The physical evolution places the arithmetic result into the output register.
+
+For nonnegative $n$-bit inputs, an $(n+1)$-bit output register accommodates the largest possible sum.
+
+A reversible implementation is
+
+$$
+U_+|a,b,z\rangle
+=
+|a,b,(z+a+b)\bmod 2^{n+1}\rangle.
+$$
+
+With the output register initially set to zero,
+
+$$
+U_+|a,b,0\rangle=|a,b,a+b\rangle.
+$$
+
+### Addition Across Superposition
+
+By linearity, the same physical addition operation acts across a superposition of inputs.
+
+$$
+U_+\sum_{a,b}\alpha_{ab}|a,b,0\rangle
+=
+\sum_{a,b}\alpha_{ab}|a,b,a+b\rangle.
+$$
+
+The physical dynamics implement the arithmetic operation across the corresponding components of the superposition.
+
+Wherever these same dynamics occur with the same physical input and output roles, Section 4 establishes that the same mathematical operation occurs.
 
 ---
 
-## 7. Where the Arithmetic Appears in Quantum Dynamics
+## 10. Multiplication
 
-### Zero, Successor and Predecessor
+Multiplication occurs within quantum mechanics through the mathematical structure of tensor products and through quantum dynamics implementing arithmetic multiplication.
 
-For a bosonic mode, the number operator $N$ gives $N|a\rangle=a|a\rangle$. The vacuum $|0\rangle$ has occupation number zero. The creation and annihilation operators act by
+Consider two physical modes with definite occupation numbers $a$ and $b$.
+
+$$
+|a,b\rangle=|a\rangle\otimes|b\rangle.
+$$
+
+Applying the tensor product of the corresponding number operators gives
 
 $$
 \begin{aligned}
-\hat a^\dagger|a\rangle
-&=\sqrt{a+1}\,|a+1\rangle,\\
-\hat a|a\rangle
-&=\sqrt a\,|a-1\rangle \quad (a>0).
-\end{aligned}
-$$
-
-On a definite occupation state, a successful creation or removal changes the occupation number by successor or predecessor. At zero, $\hat a|0\rangle$ is the zero vector. The factors in these equations matter for superpositions because they change relative amplitudes. A deterministic shift of an encoded register requires a physical implementation satisfying Section 2.
-
-In a trapped-ion experiment, [Um and colleagues](https://arxiv.org/abs/1506.07268) used a controlled interaction to add or remove a single quantum of motion. Their experiment illustrates how the dynamics can implement an arithmetic shift and why the distinction from the bare ladder operators matters.
-
-### Addition and Multiplication
-
-Let $|a,b\rangle=|a\rangle\otimes|b\rangle$ describe two modes with definite occupations. Let $I$ denote the identity on the relevant mode. Then
-
-$$
-\begin{aligned}
-(N_A\otimes I+I\otimes N_B)|a,b\rangle
-&=(a+b)|a,b\rangle,\\
 (N_A\otimes N_B)|a,b\rangle
+&=(N_A|a\rangle)\otimes(N_B|b\rangle)\\
+&=(a|a\rangle)\otimes(b|b\rangle)\\
 &=ab|a,b\rangle.
 \end{aligned}
 $$
 
-For occupations $2$ and $3$, the total number is $5$ and the product observable has value $6$. The tensor product of the two states carries the pair $(2,3)$. The product of the number observables gives the factor $2\cdot 3$. To claim that a device writes $6$ into an output register, identify the coupling that produces that output.
+The resulting eigenvalue is
 
-Superposition adds **state vectors**. The adder in Section 4 adds **integers stored in two registers**. The distinction is visible on the same example. A superposition of $|2\rangle$ and $|3\rangle$ has no definite occupation of $5$. The adder takes $|2,3,0\rangle$ to $|2,3,5\rangle$.
+$$
+\boxed{M(a,b)=ab}
+$$
 
-### Iteration
+For example,
 
-If $U$ increments a register by one modulo its capacity, then $U^k|a\rangle=|a+k\rangle$ whenever the register can hold the result without overflow.
+$$
+(N_A\otimes N_B)|2,3\rangle
+=6|2,3\rangle.
+$$
 
-Each application performs one successor operation. The completed sequence performs $k$ iterations. Mathematical induction is a rule for proving statements about every $k$.
+### Arithmetic Multiplication in Quantum Computing
+
+A quantum multiplication operation can physically implement
+
+$$
+U_\times|a,b,0\rangle
+=|a,b,ab\rangle.
+$$
+
+For example,
+
+$$
+U_\times|2,3,0\rangle
+=|2,3,6\rangle.
+$$
+
+For nonnegative $n$-bit inputs, a $2n$-bit output register accommodates the largest possible product.
+
+A reversible implementation is
+
+$$
+U_\times|a,b,z\rangle
+=
+|a,b,(z+ab)\bmod 2^{2n}\rangle.
+$$
+
+With the output register initially set to zero,
+
+$$
+U_\times|a,b,0\rangle
+=|a,b,ab\rangle.
+$$
+
+By linearity,
+
+$$
+U_\times\sum_{a,b}\alpha_{ab}|a,b,0\rangle
+=
+\sum_{a,b}\alpha_{ab}|a,b,ab\rangle.
+$$
+
+The physical evolution produces the multiplication result across the corresponding components of the superposition.
 
 ---
 
-## 8. Classical Truth Operations from Arithmetic
+## 11. Iteration
 
-For $p,q\in\{0,1\}$, use $0$ for false and $1$ for true. Suppose the physical outputs can feed the next operation and the lowest bit of the successor register is accessible. Define
+Let $U$ be a unitary operation implementing the successor transformation over the relevant numerical range.
 
 $$
-B(p)=S(p)\bmod 2,\qquad M(p,q)=pq.
+U|n\rangle=|n+1\rangle.
 $$
 
-The successor of $0$ is binary $01$ and the successor of $1$ is binary $10$. Reading the lowest bit therefore gives negation. Multiplication gives conjunction.
+Repeated application gives
 
-| $p$ | $q$ | $B(p)$ | $M(p,q)$ | $B(M(B(p),B(q)))$ | $B(M(p,B(q)))$ |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 0 | 0 | 1 | 0 | 0 | 1 |
-| 0 | 1 | 1 | 0 | 1 | 1 |
-| 1 | 0 | 0 | 0 | 1 | 0 |
-| 1 | 1 | 0 | 1 | 1 | 1 |
+$$
+U^2|n\rangle=|n+2\rangle.
+$$
 
-The last two columns give disjunction and material implication. Thus
+$$
+U^3|n\rangle=|n+3\rangle.
+$$
+
+More generally, wherever the register accommodates the resulting value,
+
+$$
+\boxed{U^k|n\rangle=|n+k\rangle}
+$$
+
+Each application of the operation constitutes an individual physical transition under the Physical Finite Predicate.
+
+The resulting sequence is
+
+$$
+s_0\rightarrow s_1\rightarrow s_2\rightarrow\cdots\rightarrow s_k.
+$$
+
+Each transition implements
+
+$$
+s_{i+1}=U(s_i).
+$$
+
+Consequently,
+
+$$
+s_k=U^k(s_0).
+$$
+
+The physical system therefore implements repeated application of a mathematical operation through successive physical state transitions.
+
+---
+
+## 12. The Arithmetic Relationships
+
+The mathematical operations identified above possess the following relationships.
+
+### Successor
+
+$$
+S(n)=n+1.
+$$
+
+### Predecessor
+
+$$
+P(S(n))=n.
+$$
+
+### Addition
+
+$$
+A(a,0)=a.
+$$
+
+$$
+A(a,S(b))=S(A(a,b)).
+$$
+
+### Multiplication
+
+$$
+M(a,0)=0.
+$$
+
+$$
+M(a,S(b))=A(M(a,b),a).
+$$
+
+### Iteration
+
+$$
+S^k(a)=a+k.
+$$
+
+Addition can therefore be implemented through repeated successor operations.
+
+$$
+A(a,b)=S^b(a).
+$$
+
+Multiplication can be implemented through repeated addition.
+
+Let
+
+$$
+F_a(x)=x+a.
+$$
+
+Then
+
+$$
+M(a,b)=F_a^b(0).
+$$
+
+For example,
+
+$$
+3\times4=0+3+3+3+3=12.
+$$
+
+The same arithmetic result can be obtained through successive physical applications of the corresponding mathematical operation.
+
+---
+
+## 13. The Arithmetic Operations of Peano Arithmetic
+
+Let
+
+$$
+\mathcal A_n=\{0,1,\ldots,2^n-1\}.
+$$
+
+Let $\mathcal O_n$ contain the arithmetic operations examined in this predicate, restricted to the corresponding permitted inputs and supplied with sufficient output capacity.
+
+| Arithmetic operation | Mathematical function | Output capacity |
+|---|---|---|
+| Zero | $Z(a)=0$ | $1$ bit |
+| Successor | $S(a)=a+1$ | $n+1$ bits |
+| Predecessor | $P(a)=a-1,\quad a>0$ | $n$ bits |
+| Addition | $A(a,b)=a+b$ | $n+1$ bits |
+| Multiplication | $M(a,b)=ab$ | $2n$ bits |
+| Iteration of successor | $S^k(a)=a+k$ | $n+1$ bits |
+
+Let $C\preceq R$ mean that $C$ is a physical system contained within $R$.
+
+The arithmetic-operation condition of the Quantum Computing Predicate is
+
+$$
+ArithmeticOps(R,n)\iff
+\forall f\in\mathcal O_n\;
+\exists C\preceq R,\quad Performs(C,f).
+$$
+
+The corresponding condition across every finite input width is
+
+$$
+ArithmeticOps(R)\iff
+\forall n\geq1,\quad ArithmeticOps(R,n).
+$$
+
+This expresses the physical availability of the mathematical operations of zero, successor, addition and multiplication, together with predecessor and iteration, across the specified numerical domains.
+
+Each individual implementation operates through physical configurations and physical state transitions.
+
+The focus of this predicate is the arithmetic operations themselves and their physical realisation.
+
+---
+
+## 14. Negation Through De Morgan's Laws
+
+### Negation of Physical Occurrence
+
+$$
+\neg Occurs(f)
+\iff
+\forall C\,
+[\neg Physical(C)\lor\neg Performs(C,f)].
+$$
+
+### Negation of the Quantum Computing Predicate
 
 $$
 \begin{aligned}
-\neg p &= B(p), & p\land q &= M(p,q),\\
-p\lor q &= B(M(B(p),B(q))), & p\to q &= B(M(p,B(q))).
+\neg P1_{QC}\iff
+\exists f\;\Big[
+&(\exists C\,[QC(C)\land Performs(C,f)])\\
+&\land\neg Occurs(f)
+\Big].
 \end{aligned}
 $$
 
-Each operation returns a bit. Feeding those bits into successive operations evaluates any finite formula built from these connectives, given enough physical resources.
+For the Quantum Computing Predicate to be false, there must exist a mathematical operation performed by a physically operating quantum computer that does not physically occur in reality.
 
-In particular, $p\lor\neg p$ always evaluates to $1$. Since $p\land\neg p$ always evaluates to $0$, the formula $(p\land\neg p)\to q$ evaluates to $1$ for either value of $q$.
+### Negation of Physical Implementation
 
-### Conclusion for P1
+$$
+\neg Performs(C,f)
+\iff
+\exists x\in X,\quad
+D_C(U_CE_C(x))\ne f(x).
+$$
 
-The same physical arithmetic that performs successor and multiplication can implement classical propositional truth tables on encoded bits. Whenever the input roles, evolution and output roles match, the same conclusion holds outside a quantum computer.
+### Negation of the Identity of Physical Dynamics
 
-### Connection to P2 and P3
+$$
+\begin{aligned}
+\neg SameDynamics(C,R,V)\iff{}&
+E_R\ne VE_C\\
+&\lor U_RV\ne VU_C\\
+&\lor D_RV\ne D_C.
+\end{aligned}
+$$
 
-P2 identifies the physical transitions that count as derivations. P3 uses classical logic for the resulting system as a whole and applies the principle of explosion in its consistency argument.
+### Negation of the Arithmetic Operations Condition
+
+$$
+\neg ArithmeticOps(R,n)\iff
+\exists f\in\mathcal O_n\;
+\forall C\preceq R,\quad
+\neg Performs(C,f).
+$$
+
+Across every finite input width,
+
+$$
+\neg ArithmeticOps(R)\iff
+\exists n\geq1,\quad
+\neg ArithmeticOps(R,n).
+$$
+
+---
+
+## 15. Connection to the Turing Predicate
+
+The Turing Predicate establishes, under P1's premises, that the relevant quantum processes implement Turing-computable mathematical functions.
+
+The Quantum Computing Predicate identifies the particular mathematical functions those physical dynamics perform.
+
+The relationship between the two predicates is as follows.
+
+1. The Turing Predicate establishes the mathematical character of the relevant effective physical processes.
+2. The Quantum Computing Predicate identifies the arithmetic transformations performed by those processes.
+3. The Physical Configuration Predicate identifies their implementation as physical configurations and transitions.
+4. The Physical Finite Predicate establishes the conditions under which each individual operation is physically completed through finite means.
+5. The identity of physical dynamics establishes that the same mathematical operation occurs wherever the corresponding physical transformation and physical roles are realised.
+
+---
+
+## Conclusion
+
+The mathematical operations used in quantum computing are physically performed through quantum mechanical dynamics.
+
+The operations of zero, successor, predecessor, addition, multiplication and iteration are physically realisable through the corresponding quantum configurations and transformations described above.
+
+These include the fundamental arithmetic operations used in Peano arithmetic.
+
+Under the Physical Configuration Predicate, the physical evolution performing a mathematical operation and the execution of that operation are the same physical occurrence.
+
+Wherever those same physical dynamics occur with the same physical input and output roles, they perform the same mathematical operation, independently of whether they occur inside a quantum computer or outside one.
+
+**The Turing Predicate establishes the mathematical character of the relevant physical processes. The Quantum Computing Predicate establishes which mathematical operations those processes perform.**
+
+**Reality possesses the same mathematical strength as Peano arithmetic in terms of the arithmetic operations it physically instantiates.**
+
+Here, mathematical strength refers specifically to the operational capability of physically performing the arithmetic transformations identified throughout this predicate.
 
 ---
 
 ## Sources
 
-- V. Vedral, A. Barenco and A. Ekert, [Quantum Networks for Elementary Arithmetic Operations](https://arxiv.org/pdf/quant-ph/9511018), equation (8). The three-register addition rule used above.
+- V. Vedral, A. Barenco and A. Ekert, [Quantum Networks for Elementary Arithmetic Operations](https://arxiv.org/abs/quant-ph/9511018).
 
-- T. G. Draper, [Addition on a Quantum Computer](https://arxiv.org/abs/quant-ph/0008033). A construction using the quantum Fourier transform and controlled phase rotations.
+- T. G. Draper, [Addition on a Quantum Computer](https://arxiv.org/abs/quant-ph/0008033).
 
-- Y. Tsurukame and M. Kitagawa, [NMR experiments on in-place addition circuits using quantum Fourier transformation](https://aqis-conf.org/archives/eqis03/program/posters/P612-Tsurukame.pdf). An experimental implementation of an in-place adder.
+- Y. Tsurukame and M. Kitagawa, [NMR Experiments on In-Place Addition Circuits Using Quantum Fourier Transformation](https://aqis-conf.org/archives/eqis03/program/posters/P612-Tsurukame.pdf).
 
-- M. Um et al., [Realization of near-deterministic arithmetic operations and quantum state engineering](https://arxiv.org/abs/1506.07268). Single-phonon addition and subtraction in a trapped ion.
+- M. Um et al., [Realization of Near-Deterministic Arithmetic Operations and Quantum State Engineering](https://arxiv.org/abs/1506.07268).
 
-- IBM Quantum Learning, [Classical computations on quantum computers](https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-algorithmic-foundations/simulating-classical-computations). Reversible implementations of Boolean functions.
+- IBM Quantum Learning, [Classical Computations on Quantum Computers](https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-algorithmic-foundations/simulating-classical-computations).
