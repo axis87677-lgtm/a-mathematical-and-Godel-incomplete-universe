@@ -745,13 +745,9 @@ The relationship between the two predicates is as follows.
 
 ---
 
-## Conclusion
+ ## Conclusion
 
 The mathematical operations used in quantum computing are physically performed through quantum mechanical dynamics.
-
-The operations of zero, successor, predecessor, addition, multiplication and iteration are physically realisable through the corresponding quantum configurations and transformations described above.
-
-These include the fundamental arithmetic operations used in Peano arithmetic.
 
 Under the Physical Configuration Predicate, the physical evolution performing a mathematical operation and the execution of that operation are the same physical occurrence.
 
@@ -759,10 +755,9 @@ Wherever those same physical dynamics occur with the same physical input and out
 
 **The Turing Predicate establishes the mathematical character of the relevant physical processes. The Quantum Computing Predicate establishes which mathematical operations those processes perform.**
 
-**Reality possesses the same mathematical strength as Peano arithmetic in terms of the arithmetic operations it physically instantiates.**
+**Reality physically instantiates the same fundamental arithmetic operations used in Peano arithmetic, including zero, successor, addition and multiplication, together with their associated operations of predecessor and iteration.**
 
-Here, mathematical strength refers specifically to the operational capability of physically performing the arithmetic transformations identified throughout this predicate.
-
+---
 ---
 
 ## Sources
