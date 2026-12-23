@@ -1,61 +1,95 @@
 # The Physical Finite Predicate
 
+## Scope & "Local" Clarification
 
- > **Scope & "Local" Clarification**
+**Reality & Decoherence Boundary:** Measurement may supply the stopping condition for a calculation when a specified record is produced. An intermediate operation can be complete before that record exists. The surrounding system can continue to evolve.
 
+**"Local" Meaning:** The relevant interactions take place within bounded spatial neighbourhoods, with successive interactions connected through their physical surroundings. This definition concerns the region of interaction. It does not require an entire field to fit inside that region.
 
-> * **Reality & Decoherence Boundary:** Uncollapsed or non-local processes can occur in the background/field, but any effect that enters the reality, interaction, or registered state of a conscious agent, detector, or artificial machine system must decohere into a definite outcome (with measurement acting as the halting state).
-
-> * **"Local" Meaning:** Here, "local" means spatial adjacency or nearby regions (like a neighboring property touching yours), not quantum locality/non-locality or collapse. Interactions happen at local regions bounded in space and information by Bekenstein and holographic bounds, without requiring an infinite whole acting as one indivisible cause.
-
-
+Evaluate a physical result x relative to specified starting conditions, a physical scale and a criterion for when the result has been produced. The starting conditions may include the output of an earlier interaction. This allows the present operation to be examined without assuming that the entire history of the universe has a first step.
 
 ## Predicate
 
-**P(x)** holds if and only if `x` is a finite physical result produced by finite means.
+P(x) holds if and only if x is a finite physical result produced by finite local means from the specified inputs.
 
-**P(x)** ⇔ [FinitePhysicalResult(x)] ∧ [∀s ∈ S(x): FiniteLocalProduction(s)] ∧ [∀t ∈ T(x): FiniteLocalProduction(t)]
+**P(x) ⇔ [FinitePhysicalResult(x)] ∧ [FiniteProduction(x)] ∧ [∀s ∈ S(x): FiniteLocalProduction(s)] ∧ [∀t ∈ T(x): FiniteLocalProduction(t)]**
 
-Where:
+### Where:
 
-**FiniteLocalProduction(c)** ⇔ [FiniteProcedure(c) ∨ SeparateDiscreteLocalProduction(c)] ∧ ¬RequiresInfiniteWhole(c)
+**FiniteLocalProduction(c) ⇔ [FiniteProcedure(c) ∨ SeparateDiscreteLocalProduction(c)] ∧ ¬RequiresInfiniteWhole(c)**
 
-- `x` = the physical configuration or result being examined.
-- `S(x)` = all states within `x`.
-- `T(x)` = all transitions within `x`.
-- `c` = an individual state or transition.
-- `FinitePhysicalResult(x)` = the result is finite and physical.
-- `FiniteProcedure(c)` = the state or transition is produced through a finite number of physical steps.
-- `SeparateDiscreteLocalProduction(c)` = the result is produced by discrete finite physical parts acting separately through local interactions.
-- `RequiresInfiniteWhole(c)` = the state or transition requires an infinite whole, acting by itself as one indivisible physical cause, to produce the finite result.
+- **x** = the physical configuration or result being examined.
+- **S(x)** = all state occurrences involved in producing x from the specified inputs.
+- **T(x)** = all transition occurrences involved in producing x from the specified inputs.
+- **c** = an individual state occurrence or transition.
+- **FinitePhysicalResult(x)** = the result is physical and finite under the stated criterion.
+- **FiniteProduction(x)** = producing x from the specified inputs requires only finitely many elementary physical operations in total. The surrounding process may continue indefinitely.
+- **FiniteProcedure(c)** = the specified inputs yield c through finitely many local physical operations.
+- **SeparateDiscreteLocalProduction(c)** = finitely many discrete physical parts produce c through finitely many local interactions. Their operations may occur in parallel.
+- **RequiresInfiniteWhole(c)** = producing c requires an infinite structure to act as one indivisible physical cause.
 
-An infinite mathematical description or collection of modes does not automatically make **P(x)** false. Each individual mode or part is a finite physical state, interacting locally with its surroundings.
+## Individual interactions and their collection
 
-An infinite description combined with a finite procedure can produce a finite result. Likewise, discrete parts of a series act separately through local interactions without requiring the entire series to act as one infinite whole.
+Each interaction is a distinct physical occurrence. Its place in an indefinitely continuing sequence does not, by itself, make that interaction infinite.
 
-**P(x) fails only if at least one state or transition requires an infinite whole, acting by itself, to produce the finite physical result.**
+Consider a succession of physical state transitions.
+
+**s₀ → s₁ → s₂ → s₃ → …**
+
+The transition from sᵢ to sᵢ₊₁ is labelled kᵢ. Each kᵢ is a distinct occurrence with an input state sᵢ and a resulting state sᵢ₊₁. The production of sᵢ₊₁ completes the specified transition. That state can immediately become the input to kᵢ₊₁. Two occurrences remain distinct even if they apply the same rule or return the system to a previously occupied state.
+
+Where the physical dynamics implement a specified transformation Fᵢ across its allowed inputs, the interaction performs one application of that operation.
+
+**sᵢ₊₁ = Fᵢ(sᵢ)**
+
+For the purpose of computing the next state, this application can be treated as a complete one-step computation if the rule is effectively executable and the next state is the designated output. The same application can also be one step of a longer computation.
+
+**Completion of the individual transition and termination of the entire sequence are separate claims.** Neither a final transition nor a measurement after every step is required to distinguish the individual operations.
+
+## What follows about finiteness?
+
+Suppose nᵢ counts the elementary operations required for transition kᵢ. If each nᵢ is finite, then every finite prefix has a finite operation count.
+
+**∀N ∈ ℕ: ∑(i = 0 to N − 1) nᵢ < ∞**
+
+This follows because each prefix contains finitely many finite counts. For example, if every transition takes one operation, the first N transitions take N operations. The sequence as a whole can still be infinite.
+
+This is why the predicate checks both the individual transitions and the production of the chosen result. A result reached after a finite prefix needs no final step of the entire sequence. If a proposed result exists only as a limit, its finite physical production requires a separate argument.
+
+An infinite mathematical description alone settles neither question. The physical account must identify the operations required to produce the result. Simply calling an entire continuous evolution one step does not establish that its exact physical implementation or calculation takes finite means.
+
+## When the predicate fails
+
+By De Morgan's laws the negation is
+
+**¬P(x) ⇔ [¬FinitePhysicalResult(x)] ∨ [¬FiniteProduction(x)] ∨ [∃s ∈ S(x): ¬FiniteLocalProduction(s)] ∨ [∃t ∈ T(x): ¬FiniteLocalProduction(t)]**
+
+An individual occurrence fails the local test if it requires an infinite whole acting indivisibly, or if neither permitted form of finite production applies.
+
 ## Evidence in physical reality
----
-## Locality, finite regions, and finite information (GR + Standard Model + entropy bounds)
 
-In both general relativity and the Standard Model, every physical interaction is local.
+### Locality, finite regions, and finite information (GR + Standard Model + entropy bounds)
 
-- An event is a point in spacetime.
-- The field values (or operators) that enter any interaction term are the values at that point. The Lagrangian density couples fields only at the same point.
-- No term in the Einstein-Hilbert action or in the Standard Model Lagrangian couples a field at one point to a field at a different point. Propagation between points occurs only by finite-speed signals (≤ c).
+Local coupling specifies where a physical interaction takes place. The number of elementary operations needed for a result is a further question. For systems satisfying its assumptions, the Bekenstein bound constrains entropy in terms of energy and size. The covariant entropy bound concerns appropriate light-sheets. Neither supplies a count of the transitions that have occurred. Even a two-state system can alternate indefinitely.
 
-Any physical process that occurs is confined to a finite spatial neighborhood of the point where the interaction takes place. Whatever is interacting inside that neighborhood has finite spatial support. There is no physical mechanism by which an infinite spatial structure can act, as a single cause, at one event. The infinite whole, if it exists, is outside the causal past of the event and cannot contribute to the local interaction.
+See [Bousso, Light-sheets and Bekenstein's bound](https://arxiv.org/abs/hep-th/0210295).
 
-Inside any such finite region the information content is also finite. The Bekenstein bound states that a system of energy `E` confined to a region of radius `R` can have entropy at most `S ≤ 2πER / ħc`. Finite energy and finite size therefore imply finite entropy, hence only a finite number of distinguishable configurations. The holographic (covariant entropy) bound sharpens the same limit: the entropy of any region is bounded by the area of its boundary in Planck units. A finite boundary area again yields only finitely many mutually distinguishable states.
+### Casimir force
 
-Because every measured outcome is produced by a finite number of local events, each local event is confined to a finite spatial neighborhood, and each such neighborhood can support only finitely many distinguishable configurations, every physical result is produced by finite means. An infinite global geometry (if it exists) does not enter the production of any individual finite result, nor does it supply an infinite number of configurations inside the region that actually interacts.
+An infinite mode expansion in a calculation does not show that nature executes an infinite sequence of additions. The Casimir force can also be calculated through interactions between charges and currents.
 
-## Casimir force
+### Vacuum field modes
 
-Two uncharged metal plates in vacuum attract each other. The electromagnetic modes between the plates are restricted; modes outside are not. Each mode is its own separate oscillation that is contained within its region. The lower energy density between the plates is the sum of the discrete modes that fit in the gap. No infinite whole acts across the plates. The force is the net result of the local mode restrictions.
+Field modes can extend across a region, and different choices of modes can describe the same field. These examples illustrate why the mathematical description alone cannot determine the physical step count.
 
-## Vacuum field modes
+See [Rodríguez-Vázquez et al. on local and global modes](https://arxiv.org/abs/1403.0073) and [Jaffe, The Casimir Effect and the Quantum Vacuum](https://arxiv.org/abs/hep-th/0503158).
 
-In quantum field theory the vacuum is a sum of independent harmonic-oscillator modes, one for each wave-vector and polarization. Each mode is its own separate oscillation that is contained within its region. Each mode has its own zero-point energy and fluctuates separately. A mode couples only to charges or currents in its local region. There is no single infinite interaction that acts on the entire universe at once. The measured effects (Lamb shift, Casimir, spontaneous emission) come from the discrete local modes that are present.
+### Decoherence and records
 
-These are the observed chains. Each mode or interaction is a separate finite part that acts only locally. The finite result is produced by those parts, not by an infinite whole acting as one. Every physical result is finite, even under the so-called continuous description.
+Environmental decoherence helps explain suppression of interference between alternatives. By itself it does not select a unique observed outcome. A record can serve as the endpoint specified for a run without making every physical interaction a measurement.
+
+See [Schlosshauer, Decoherence, the measurement problem, and interpretations of quantum mechanics](https://arxiv.org/abs/quant-ph/0312059).
+
+## Connection to P1
+
+Use the individual-interaction condition when discussing a transition rule. Use the full predicate when claiming that a particular physical result was produced in finitely many operations. Whether every relevant physical result satisfies this predicate is a physical premise that requires evidence.
