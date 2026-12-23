@@ -8,6 +8,8 @@
 
 Evaluate a physical result x relative to specified starting conditions, a physical scale and a criterion for when the result has been produced. The starting conditions may include the output of an earlier interaction. This allows the present operation to be examined without assuming that the entire history of the universe has a first step.
 
+---
+
 ## Predicate
 
 P(x) holds if and only if x is a finite physical result produced by finite local means from the specified inputs.
@@ -28,7 +30,9 @@ P(x) holds if and only if x is a finite physical result produced by finite local
 - **SeparateDiscreteLocalProduction(c)** = finitely many discrete physical parts produce c through finitely many local interactions. Their operations may occur in parallel.
 - **RequiresInfiniteWhole(c)** = producing c requires an infinite structure to act as one indivisible physical cause.
 
-## Individual interactions and their collection
+---
+
+## Individual Interactions and Their Collection
 
 Each interaction is a distinct physical occurrence. Its place in an indefinitely continuing sequence does not, by itself, make that interaction infinite.
 
@@ -36,7 +40,9 @@ Consider a succession of physical state transitions.
 
 **s₀ → s₁ → s₂ → s₃ → …**
 
-The transition from sᵢ to sᵢ₊₁ is labelled kᵢ. Each kᵢ is a distinct occurrence with an input state sᵢ and a resulting state sᵢ₊₁. The production of sᵢ₊₁ completes the specified transition. That state can immediately become the input to kᵢ₊₁. Two occurrences remain distinct even if they apply the same rule or return the system to a previously occupied state.
+The transition from sᵢ to sᵢ₊₁ is labelled kᵢ. Each kᵢ is a distinct occurrence with an input state sᵢ and a resulting state sᵢ₊₁.
+
+The production of sᵢ₊₁ completes the specified transition. That state can immediately become the input to kᵢ₊₁. Two occurrences remain distinct even if they apply the same rule or return the system to a previously occupied state.
 
 Where the physical dynamics implement a specified transformation Fᵢ across its allowed inputs, the interaction performs one application of that operation.
 
@@ -44,9 +50,13 @@ Where the physical dynamics implement a specified transformation Fᵢ across its
 
 For the purpose of computing the next state, this application can be treated as a complete one-step computation if the rule is effectively executable and the next state is the designated output. The same application can also be one step of a longer computation.
 
-**Completion of the individual transition and termination of the entire sequence are separate claims.** Neither a final transition nor a measurement after every step is required to distinguish the individual operations.
+**Completion of the individual transition and termination of the entire sequence are separate claims.**
 
-## What follows about finiteness?
+Neither a final transition nor a measurement after every step is required to distinguish the individual operations.
+
+---
+
+## What Follows About Finiteness?
 
 Suppose nᵢ counts the elementary operations required for transition kᵢ. If each nᵢ is finite, then every finite prefix has a finite operation count.
 
@@ -54,11 +64,13 @@ Suppose nᵢ counts the elementary operations required for transition kᵢ. If e
 
 This follows because each prefix contains finitely many finite counts. For example, if every transition takes one operation, the first N transitions take N operations. The sequence as a whole can still be infinite.
 
-This is why the predicate checks both the individual transitions and the production of the chosen result. A result reached after a finite prefix needs no final step of the entire sequence. If a proposed result exists only as a limit, its finite physical production requires a separate argument.
+This is why the predicate checks both the individual transitions and the production of the chosen result. A result reached after a finite prefix needs no final step of the entire sequence.
 
-An infinite mathematical description alone settles neither question. The physical account must identify the operations required to produce the result. Simply calling an entire continuous evolution one step does not establish that its exact physical implementation or calculation takes finite means.
+An infinite mathematical description or collection of modes does not automatically make P(x) false. An infinite mathematical description can coexist with a finite physical procedure producing a finite result.
 
-## When the predicate fails
+---
+
+## When the Predicate Fails
 
 By De Morgan's laws the negation is
 
@@ -66,30 +78,44 @@ By De Morgan's laws the negation is
 
 An individual occurrence fails the local test if it requires an infinite whole acting indivisibly, or if neither permitted form of finite production applies.
 
-## Evidence in physical reality
+---
 
-### Locality, finite regions, and finite information (GR + Standard Model + entropy bounds)
+## Evidence in Physical Reality
 
-Local coupling specifies where a physical interaction takes place. The number of elementary operations needed for a result is a further question. For systems satisfying its assumptions, the Bekenstein bound constrains entropy in terms of energy and size. The covariant entropy bound concerns appropriate light-sheets. Neither supplies a count of the transitions that have occurred. Even a two-state system can alternate indefinitely.
+### Locality, Finite Regions, and Finite Information (GR + Standard Model + Entropy Bounds)
+
+Local coupling specifies where a physical interaction takes place. Interactions occur through the physical configurations present within the relevant region.
+
+For systems satisfying its assumptions, the Bekenstein bound constrains entropy in terms of energy and size. The covariant entropy bound concerns appropriate light-sheets.
 
 See [Bousso, Light-sheets and Bekenstein's bound](https://arxiv.org/abs/hep-th/0210295).
 
-### Casimir force
+### Casimir Force
 
 An infinite mode expansion in a calculation does not show that nature executes an infinite sequence of additions. The Casimir force can also be calculated through interactions between charges and currents.
 
-### Vacuum field modes
+### Vacuum Field Modes
 
-Field modes can extend across a region, and different choices of modes can describe the same field. These examples illustrate why the mathematical description alone cannot determine the physical step count.
+Field modes can extend across a region, and different choices of modes can describe the same field. The physical interactions occur through the relevant local couplings of the field.
+
+An infinite mathematical representation does not automatically require an infinite whole acting as one indivisible physical cause.
 
 See [Rodríguez-Vázquez et al. on local and global modes](https://arxiv.org/abs/1403.0073) and [Jaffe, The Casimir Effect and the Quantum Vacuum](https://arxiv.org/abs/hep-th/0503158).
 
-### Decoherence and records
+### Decoherence and Records
 
-Environmental decoherence helps explain suppression of interference between alternatives. By itself it does not select a unique observed outcome. A record can serve as the endpoint specified for a run without making every physical interaction a measurement.
+Environmental decoherence helps explain suppression of interference between alternatives. A record can serve as the endpoint specified for a run without making every physical interaction a measurement.
 
 See [Schlosshauer, Decoherence, the measurement problem, and interpretations of quantum mechanics](https://arxiv.org/abs/quant-ph/0312059).
 
+---
+
 ## Connection to P1
 
-Use the individual-interaction condition when discussing a transition rule. Use the full predicate when claiming that a particular physical result was produced in finitely many operations. Whether every relevant physical result satisfies this predicate is a physical premise that requires evidence.
+The individual-interaction condition applies when evaluating a physical transition rule.
+
+The full Physical Finite Predicate applies when evaluating whether a particular physical result was produced through finitely many physical operations.
+
+Each individual operation can be completed within a larger sequence of operations, even when that surrounding sequence continues indefinitely.
+
+**The finiteness of an individual physical computation is independent of whether the totality of physical reality is finite or infinite.**
