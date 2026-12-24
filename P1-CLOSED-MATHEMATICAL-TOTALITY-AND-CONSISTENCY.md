@@ -407,5 +407,26 @@ $$
 **Proof.** Choose $h\in W_\Gamma$. Every starting assertion is true in $h$. A subsystem may use only some of the allowed rules. Each rule it uses still preserves truth in $h$, so induction on the length of a derivation gives $v_h(A)=1$ for every derived $A$. If both $A$ and $\neg A$ were derivable, $v_h(A)$ and $1-v_h(A)$ would both equal $1$. This is impossible. $\square$
 
 **Explosion in P3.** From $A$ one can infer $A\lor B$. Together with $\neg A$ this yields any $B$. Yet $A\land\neg A$ has value $0$ in the common history, so a truth-preserving derivation cannot produce every sentence. The common history thus supplies the nontriviality required by P3.
+---
+# Conclusion:
+Under P1's physical-role and coverage premises, the whole structure uses one classical interpretation of its physical claims. The actual history satisfies the covered requirements together. Truth-preserving deductions from those requirements are therefore consistent.
 
-**Conclusion.** Under P1's physical-role and coverage premises, the whole structure uses one classical interpretation of its physical claims. The actual history satisfies the covered requirements together. Truth-preserving deductions from those requirements are therefore consistent.
+### Closed Quantum System and Unitary Evolution
+
+Since the mathematical dynamics identified in P1 are quantum mechanical and extend throughout the closed mathematical totality under the shared-process and coverage premises, reality in its totality constitutes a single closed quantum system.
+
+Any additional physical universe, subsystem or interaction would itself belong to that totality. Consequently, no external physical environment exists relative to the totality.
+
+Under the standard quantum-mechanical postulate governing closed systems, reality therefore evolves globally through unitary evolution.
+
+$$
+|\Psi(t_2)\rangle=U(t_2,t_1)|\Psi(t_1)\rangle
+$$
+
+where
+
+$$
+U^\dagger U=UU^\dagger=I.
+$$
+
+**Individual subsystems may be open relative to one another while reality in its totality remains a single closed quantum system governed by unitary evolution, regardless of whether its physical extent is finite or infinite.**
