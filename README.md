@@ -23,9 +23,9 @@ The English argument is the metalanguage. It takes facts, or what science treats
 
 Those English deductions are the content of the argument.
 
-Once the premises are stated, each one can be declared as an axiom in Lean. The conclusion can then be written as a theorem that collects the axioms and applies the specified inference rules.
+Once the premises are stated, each one is declared as an axiom in Lean where the corresponding inference is formalised. The conclusion is then written as a theorem that collects the axioms and applies the specified inference rules.
 
-Lean can check, by formal syntactic rules alone, that the conclusion follows from those axioms with no missing steps.
+Lean checks, by formal syntactic rules alone, that the conclusion follows from those axioms with no missing steps.
 
 This applies Tarski's distinction between the object language and the metalanguage.
 
@@ -43,7 +43,7 @@ Lean 4 appears here as an object language in Tarski's sense.
 
 It is a syntactic register, a place to write down each premise and the conclusion as tokens so the argument's shape is visible.
 
-Where Lean is used solely as notation, no independent derivation is claimed in Lean, because the reasoning is performed in the metalanguage (English), which assigns meaning to the object-language tokens.
+The reasoning is performed in the metalanguage (English), which assigns meaning to the object-language tokens.
 
 English derives the premises from facts and empirical material and draws the conclusion.
 
@@ -51,7 +51,7 @@ Lean records the result.
 
 The mathematical predicates formalise the relationships expressed within the metalanguage.
 
-**The English argument supplies the reasoning. The mathematical predicates specify its logical structure. Lean supplies the object-language notation and, where implemented, mechanical verification of the stated inferences.**
+**The proof is the English. The mathematical predicates specify its logical structure. Lean supplies the object-language notation and mechanical verification of the formalised inferences.**
 
 ---
 
@@ -73,7 +73,7 @@ The symbols are physical markings on a physical object.
 
 The instructions are physical configurations of the machine.
 
-Under the physical reading adopted here, symbols are physical marks that the machine reads, writes and erases according to mechanical rules.
+Symbols are physical marks that the machine reads, writes and erases according to mechanical rules.
 
 Turing's Sections 1–2 make the structure explicit.
 
@@ -97,22 +97,22 @@ And in §9(III) he replaces the computer's "state of mind" with a written note o
 
 The direction matters. The physical inscription is the definite thing, and the mentalistic vocabulary is the imprecise description it replaces.
 
-That is the physical identity principle adopted throughout this argument.
+This is the physical identity principle applied throughout the argument.
 
 > **p = p**
 
 ## Physical Configurations in Quantum Mechanics
 
-This is the structure attributed to reality throughout this argument.
+This is the structure I identify in physical reality.
 
 - A quantum state is a configuration.
-- The physical basis state participating in the relevant interaction occupies the role of the scanned symbol.
-- The Hamiltonian and unitary evolution supply the dynamics.
+- The physical basis state participating in the interaction occupies the role of the scanned symbol.
+- The Hamiltonian and unitary evolution supply the dynamics governing the transformation.
 - The transition from one configuration to the next is the state-to-state transition.
 
 A scanned symbol is the physical configuration the machine is currently coupled to, the point at which the machine "becomes aware" of the symbol, in Turing's sense of the scanned square.
 
-Reality physically realises configurations, scanned symbols and instructions, whether through measurement or unitary quantum dynamics, wherever the corresponding physical roles are instantiated.
+Reality physically realises configurations, scanned symbols and instructions through its physical interactions and quantum dynamics.
 
 ## The Physical Ontology of Symbols and Meaning
 
@@ -136,7 +136,7 @@ In a computer, the meaning of a bit is its physical role in the machine, and the
 
 ### The Physical Production of Computer Code
 
-The code you type was never abstract at any point under this ontology.
+The code you type was never abstract at any point.
 
 It began as a physical configuration in a brain, a pattern of neural firing and synaptic weighting in frontal and parietal cortex, and that configuration was the idea.
 
@@ -154,7 +154,7 @@ That voltage is a difference in electric potential.
 
 It drives charge into the gate of a transistor, and the gate voltage determines whether the channel between source and drain conducts.
 
-The transistor is a physical switch. Above threshold, charge accumulates in the channel and current flows. Below threshold, it does not conduct in the same way.
+The transistor is a physical switch. Above threshold, charge accumulates in the channel and current flows. Below threshold, conduction is suppressed.
 
 This physical switching behaviour supplies the basis for binary operations.
 
@@ -176,7 +176,7 @@ The same holds for storage and display.
 
 - A bit in SRAM is maintained by a loop of transistors holding a node high or low.
 - In DRAM it is charge on a capacitor, refreshed periodically.
-- In flash memory it can be represented by electrons trapped on a floating gate, where the presence or absence of trapped charge determines the stored value.
+- In floating-gate flash memory it is represented by electrons trapped on a floating gate, where the stored charge determines the stored value.
 
 The code you type is stored as these physical charge states, moved by voltages and read back by sensing whether current flows.
 
@@ -224,7 +224,7 @@ There is no abstract description hovering above the physical pattern and no abst
 
 > **p = p**
 
-**Nothing is abstract under the ontology adopted throughout this argument.**
+**Nothing is abstract.**
 
 ---
 
@@ -249,7 +249,7 @@ The stored bit is a physical degree of freedom with a thermodynamic footprint.
 
 The information a physical system carries is physically realised through its configurations, energy and entropy.
 
-Under the physical ontology of this argument, there is no separate abstract information layer hovering above the physics.
+There is no separate abstract information layer hovering above the physics.
 
 The information is physically carried by the state.
 
@@ -259,11 +259,11 @@ The information is physically carried by the state.
 
 Physical information capacity is constrained by gravitational entropy bounds.
 
-The Bekenstein bound limits the entropy of a system satisfying its physical assumptions, with finite energy confined to a finite region.
+The Bekenstein bound limits the entropy of systems within its domain of applicability, with finite energy confined to a finite region.
 
 The holographic principle relates gravitational information capacity to boundary area measured in Planck units.
 
-The Physical Finite Predicate establishes the conditions under which individual physical results are produced through finite local means.
+The Physical Finite Predicate grounds the finiteness of individual physical results in their production through finite local means.
 
 A finite brain cannot simultaneously contain an infinite number of physically distinguishable thoughts.
 
@@ -271,7 +271,7 @@ An infinite mathematical description does not automatically require an infinite 
 
 Even if space were infinite, this would not mean that any individual physical computation requires an infinite number of operations.
 
-A computation occurring within a finite physical system can involve finite configurations and finite transitions, regardless of whether the universe as a whole is spatially infinite.
+Each individual finite physical computation consists of physical configurations and physical transitions, regardless of whether the universe as a whole is spatially infinite.
 
 The cardinality of the universe does not determine the number of steps in an individual computation.
 
@@ -283,19 +283,53 @@ Consider a succession of physical state transitions.
 
 > **s₀ → s₁ → s₂ → s₃ → ⋯**
 
-Each transition is a distinct physical occurrence.
+Each individual interaction is a distinct physical occurrence.
 
 The transition from sᵢ to sᵢ₊₁ is labelled kᵢ.
 
 Each kᵢ has an input configuration sᵢ and a resulting configuration sᵢ₊₁.
 
-Where the physical dynamics implement a mathematical transformation Fᵢ, the corresponding physical operation is
+The production of sᵢ₊₁ completes the individual transition kᵢ.
+
+The resulting configuration then supplies the input to the next interaction kᵢ₊₁.
+
+The individual occurrences remain distinct even when they execute the same mathematical operation or return the system to a previously occupied state.
+
+The physical dynamics execute the transformation Fᵢ.
 
 > **sᵢ₊₁ = Fᵢ(sᵢ)**
 
-The completion of an individual operation and the termination of the entire sequence are separate claims.
+Each application constitutes an individual physical operation.
 
-An indefinitely continuing sequence can contain individually completed finite physical computations.
+The resulting configuration is the completed output of that operation and the input to the subsequent operation.
+
+The surrounding sequence does not need to terminate for an individual interaction to complete.
+
+For example,
+
+> **s₀ → s₁**
+
+is one physical transition.
+
+> **s₁ → s₂**
+
+is another physical transition.
+
+> **s₂ → s₃**
+
+is another physical transition.
+
+Their membership in the same collection does not remove their individual physical identities.
+
+An infinite collection of individually finite computations does not make each computation infinite.
+
+Let nᵢ denote the number of elementary physical operations required for transition kᵢ.
+
+If every nᵢ is finite, then every finite collection of successive transitions has a finite operation count.
+
+> **∀N ∈ ℕ, ∑(i = 0 to N − 1) nᵢ < ∞**
+
+The individual computation is completed through the production of its resulting physical configuration.
 
 **The finiteness of an individual physical computation is independent of whether the totality of physical reality is finite or infinite.**
 
@@ -305,11 +339,11 @@ An indefinitely continuing sequence can contain individually completed finite ph
 
 The Church–Turing thesis does not require symbols to possess a separate abstract existence.
 
-Under the physical reading adopted here, the relevant symbols are discrete, finite and mechanically manipulable physical configurations.
+The relevant symbols are discrete, finite and mechanically manipulable physical configurations.
 
 This matters for every premise.
 
-P1 establishes the mathematical character of the relevant physical processes through the effective methods and mathematical operations they implement.
+P1 establishes the mathematical character of physical processes through the effective methods and mathematical operations they implement.
 
 P2 and P3 then apply that result.
 
@@ -327,7 +361,7 @@ The formal law of identity is
 
 > **A = A**
 
-Under this framework, the physical configuration is identical to itself regardless of the description applied to it.
+The physical configuration is identical to itself regardless of the description applied to it.
 
 The same holds for the finite step count in every premise.
 
@@ -341,9 +375,9 @@ No additional nonphysical step layer, symbol layer, derivation layer or proof la
 
 ## The Mathematical Structure of Physical Reality
 
-Naturally occurring quantum processes are examined according to the four conditions for an effective method given in the Stanford Encyclopedia of Philosophy entry on the Church–Turing Thesis, Section 1.2.
+The first physical claim of this argument is that naturally occurring quantum processes within a conscious agent's physically accessible reality satisfy the four conditions for an effective method given in the Stanford Encyclopedia of Philosophy entry on the Church–Turing Thesis, Section 1.2.
 
-The Turing Predicate applies these conditions to the relevant physical processes within a conscious agent's physically accessible reality.
+The Turing Predicate establishes the logical structure of this claim.
 
 An effective method must meet four conditions.
 
@@ -359,7 +393,7 @@ The physical configurations of a quantum system include:
 - The vacuum configuration.
 - The physical configurations participating in local quantum interactions.
 
-Under the Physical Configuration Predicate, each participating configuration is a physical state occupying a specified physical role.
+Each participating configuration is a physical state occupying a specified physical role.
 
 A continuous amplitude is not an infinite string of decimal symbols physically written into a register.
 
@@ -367,55 +401,59 @@ It is a physical magnitude associated with the quantum state.
 
 The infinite decimal expansion is a mathematical representation.
 
-The infinite whole of the field does not need to perform an interaction as one indivisible physical cause.
+The infinite whole of the field does not perform the interaction as one indivisible physical cause.
 
 The relevant constituent of the field interacts through the physical coupling or boundary defining the participating region.
 
-The procedural step is therefore examined through the finite local configurations participating in that interaction.
+The procedural step consists of the finite local configurations participating in that interaction.
 
 The transitions between these states are governed by physical laws.
 
 These configurations and the fixed laws governing their transitions supply the physical implementation of the instructions.
 
-The vacuum or ground configuration |0⟩ supplies a physical configuration of zero occupation where applicable.
+The vacuum occupation configuration |0⟩ supplies a physical configuration of zero occupation.
 
-The entire physical system operates through its physical dynamics.
+The physical system operates mechanically through its physical dynamics.
 
 ---
 
 ## 2. It Produces the Result in a Finite Number of Steps
 
-A naturally occurring quantum process satisfying the Physical Finite Predicate produces its specified result through finitely many elementary physical operations.
+The physical process produces its specified result through finitely many elementary physical operations.
 
-In quantum information theory, quantum computations can be implemented through finite sequences of quantum gates.
+In quantum information theory, quantum computations are implemented through sequences of quantum gates.
 
 Each gate constitutes an elementary operation at the specified computational scale.
 
 The physical state transitions from its initial configuration through a sequence of operations until it reaches the designated output configuration.
 
-Measurement may supply the halting condition when the specified result is a definite measurement record.
+Measurement supplies the halting condition when the specified result is a definite measurement record.
 
-The completion of an intermediate mathematical operation can occur before that measurement.
+An intermediate operation is complete when it produces its designated resulting configuration.
 
-The surrounding physical system can continue evolving indefinitely.
+The surrounding physical system continues evolving independently of the completion of that operation.
 
 ### Individual Physical Results
 
-When a quantum system interacts with a measurement apparatus, it can yield a physical measurement record.
+When a quantum system interacts with a measurement apparatus and produces a measurement record, that record is a physical result.
 
-Even where the underlying theory is probabilistic, an individual measurement can produce a definite registered result.
+Even where the underlying theory is probabilistic, an individual registered measurement produces a definite recorded result.
 
-A probability distribution may also constitute the mathematical output of an effective procedure when the procedure computes that distribution.
+A probability distribution is itself a mathematical result when the effective procedure computes that distribution.
 
-Each relevant computation is evaluated according to its specified inputs, physical transformation and designated output.
+Each computation is evaluated according to its physical inputs, physical transformation and designated output.
 
 The finiteness condition concerns the physical production of that result.
+
+The entire history of physical reality does not need to terminate for the individual computation to finish.
 
 ---
 
 ## 3. It Can, in Principle, Be Carried Out by a Human With Paper and Pencil
 
-The relevant physical configurations and transitions can be represented through mathematical symbols and calculated by hand wherever their transition rules satisfy the effective-method conditions.
+The physical configurations and transitions are represented through mathematical symbols.
+
+The effective-method premise requires that their successive values be obtainable through finite mechanical instructions that a human can execute with paper and pencil.
 
 Turing's tape machine was itself an idealisation of physical markings.
 
@@ -443,15 +481,19 @@ A symbol here is the physical configuration itself under its specified physical 
 
 An amplitude is a physical magnitude associated with the system.
 
-The mathematical representation of that magnitude and the physical configuration carrying it occupy different descriptive roles within the same physical ontology.
+The mathematical representation of that magnitude and the physical configuration carrying it occupy different descriptive roles.
+
+Both descriptions and their physical production belong to physical reality.
 
 ### On Step Count
 
-Each elementary physical transition constitutes an individual operation at the specified physical scale.
+Each elementary physical transition constitutes an individual physical operation.
 
-A completed physical transformation may serve as one operation within a larger computation.
+The production of the next designated configuration completes that operation.
 
-Where the rule is effectively executable and the next configuration is the designated output, the individual application can itself constitute a completed computation.
+The resulting configuration supplies the input to the following operation.
+
+The individual interaction possesses its own physical identity and its own specified result.
 
 An indefinitely continuing collection of physical interactions does not make each individual interaction infinite.
 
@@ -459,9 +501,11 @@ An indefinitely continuing collection of physical interactions does not make eac
 
 The argument does not enumerate every individual quantum process.
 
-It examines the class through the common physical structure of configurations, instructions and transitions specified in the Turing Predicate.
+It covers the class through the common physical structure of configurations, instructions and transitions specified in the Turing Predicate.
 
-The class premise applies to relevant physical processes that satisfy the effective-method conditions.
+The class premise is that every physical interaction belonging to the relevant computations of a conscious agent's accessible reality participates in an effective physical method.
+
+The function being implemented exists independently of whether the conscious agent knows its mathematical specification.
 
 ---
 
@@ -475,7 +519,7 @@ Under the Church–Turing thesis,
 
 > **EffectiveMethod(m) ∧ Obtains(m,f) ⇒ f ∈ S**
 
-Here the effective method is the naturally occurring physical process satisfying the specified conditions.
+Here the effective method is the naturally occurring physical process identified by the preceding conditions.
 
 The function f whose values that method obtains is the mapping implemented through the physical configuration-to-configuration transitions.
 
@@ -487,11 +531,13 @@ Consequently,
 
 The physical operations implementing those functions therefore possess a mathematical structure.
 
+**The mathematical character of the physical process follows from the operation it physically executes.**
+
 ---
 
 ## Extension Beyond the Conscious Agent's Reality
 
-The relevant physical processes within a conscious agent's accessible reality participate in the effective methods identified by the Turing Predicate.
+The physical processes within a conscious agent's accessible reality participate in the effective methods identified by the Turing Predicate.
 
 The physical steps execute the computation.
 
@@ -503,11 +549,13 @@ Let k represent an individual implementing step of a physical computation.
 
 Let T<sub>m</sub>(j,z) represent the mathematical transition rule of method m at instruction j.
 
-Under the physical implementation premise,
+The physical implementation premise establishes the correspondence
 
 > **∀z, D<sub>k</sub>(z) ⇔ T<sub>m</sub>(j,z)**
 
-Suppose a physical process p outside the conscious agent's accessible reality possesses the same relevant physical dynamics and input and output roles.
+The shared-process premise extends this correspondence to physical processes beyond the conscious agent's accessible reality.
+
+Let p be a physical process possessing the same relevant physical dynamics and input and output roles.
 
 Then
 
@@ -523,17 +571,21 @@ Therefore,
 
 The same physical process performs the same mathematical operation wherever those dynamics and physical roles occur.
 
+The mathematical identity of the operation does not depend on whether it contributes to a measurement performed by a conscious agent.
+
 The process outside the observer's reach does not require a separate measurement or halting event to preserve the mathematical identity of its individual operations.
 
-Under the shared-process premise, every fundamental process and coupling within the physical totality possesses the corresponding mathematical structure.
+Every fundamental process and coupling covered by the shared-process premise possesses the corresponding mathematical structure.
 
 This extends the mathematical character of the implementing processes throughout reality, including processes that continue indefinitely.
+
+**Reality does not need to terminate as one computation for its constituent physical operations to be mathematical.**
 
 ---
 
 ## Closed Mathematical Totality
 
-Because the physical processes identified in P1 possess mathematical structure, the corresponding physical systems can be combined into one mathematical structure.
+Because the physical processes identified in P1 possess mathematical structure, their collective structure forms one mathematical system.
 
 For two independent mathematical systems with state spaces S₀ and S₁,
 
@@ -557,7 +609,7 @@ The complete physical structure is represented by
 
 > **ℳ<sub>h</sub> = (Ω<sub>h</sub>, (U<sub>h,i</sub>)<sub>i∈I</sub>, R<sub>σ</sub>)**
 
-Any additional physically existent universe, subsystem or interaction would itself belong to reality in its totality.
+Any additional physically existent universe, subsystem or interaction belongs to reality in its totality.
 
 Consequently,
 
@@ -571,19 +623,25 @@ This remains true regardless of whether reality contains finitely or infinitely 
 
 Every individual level of a hierarchy may remain open while the complete physical totality remains closed.
 
-**Under the mathematical coverage and totality premises, reality constitutes one closed mathematical system.**
+The Mathematical Totality Predicate includes every physical process and every connection within the same mathematical structure.
+
+**Reality constitutes one closed mathematical system.**
 
 ---
 
 ## Closed Quantum System and Unitary Evolution
 
-Since the mathematical dynamics identified in P1 are quantum mechanical and extend throughout the closed mathematical totality under the shared-process and coverage premises, reality in its totality constitutes a single closed quantum system.
+The mathematical dynamics identified in P1 are quantum mechanical.
 
-Any additional physical universe, subsystem or interaction would itself belong to that totality.
+The shared-process and coverage premises extend those dynamics throughout the closed mathematical totality.
+
+Reality in its totality therefore constitutes a single closed quantum system within this argument.
+
+Any additional physical universe, subsystem or interaction belongs to that totality.
 
 Consequently, no external physical environment exists relative to the totality.
 
-Under the standard quantum-mechanical postulate governing closed systems, reality therefore evolves globally through unitary evolution.
+The standard quantum-mechanical postulate governing closed systems gives global unitary evolution.
 
 > **|Ψ(t₂)⟩ = U(t₂,t₁)|Ψ(t₁)⟩**
 
@@ -597,9 +655,9 @@ Individual subsystems may be open relative to one another while reality in its t
 
 ## Mathematical Operations Instantiated in Reality
 
-The mathematical operations used in quantum computing are instantiated in physical reality.
+The mathematical operations used in quantum computing are instantiated in physical reality naturally.
 
-The first part of Premise 1 establishes the mathematical character of the relevant physical processes through the Turing Predicate.
+The first part of Premise 1 establishes the mathematical character of the physical processes through the Turing Predicate.
 
 What follows identifies which mathematical operations those physical dynamics perform.
 
@@ -618,13 +676,13 @@ When a quantum computer performs an arithmetic operation, the physical dynamics 
 
 The human selects the relevant physical configuration and reads the result.
 
-The arithmetic transformation is performed through the physical evolution of the system.
+The arithmetic transformation is performed through the natural physical evolution of the system.
 
 Let
 
 > **Performs(C,f) ⇔ ∀x ∈ X, D<sub>C</sub>(U<sub>C</sub>E<sub>C</sub>(x)) = f(x)**
 
-Suppose a naturally occurring physical system R possesses the same relevant physical dynamics and input and output roles as C.
+Let R be a naturally occurring physical system possessing the same relevant physical dynamics and physical input and output roles as C.
 
 Then
 
@@ -639,6 +697,10 @@ Therefore,
 > **Performs(C,f) ∧ SameDynamics(C,R,V) ⇒ Performs(R,f)**
 
 The mathematical identity of the operation is preserved wherever the corresponding physical transformation occurs.
+
+The same physical dynamics performing the same transformation through the same physical roles constitute the same mathematical operation.
+
+> **p = p**
 
 ### Arithmetic Relationships
 
@@ -662,7 +724,7 @@ The arithmetic operations identified in the Quantum Computing Predicate possess 
 
 These are the fundamental arithmetic operations used in Peano arithmetic, together with their associated operations of predecessor and iteration.
 
-**P1 establishes the mathematical character of the relevant physical processes and identifies the arithmetic operations those processes physically perform.**
+**Reality physically instantiates the same fundamental arithmetic operations used in Peano arithmetic.**
 
 ---
 
@@ -672,17 +734,19 @@ These are the fundamental arithmetic operations used in Peano arithmetic, togeth
 
 Physical quantum computational systems use physical configurations to perform their symbolic and computational operations.
 
-In this case, the relevant physical basis states function as symbols and instantiate the primitives of a Post-style formal production system wherever the production correspondence holds.
+The physical basis states function as symbols within the corresponding physical production system.
 
-Because of P1, those processes possess mathematical structure.
+P1 establishes that those processes possess mathematical structure.
 
-Because everything is physical under the ontology adopted throughout this argument, the formal system and its physical implementation do not require separate realms of existence.
+Because everything is physical, the formal system and its physical implementation do not require separate realms of existence.
 
 The physical configurations supply the symbols.
 
 The physical dynamics supply the transformations.
 
 The permitted sequences of physical transitions supply the derivations.
+
+The Physical Formal System Predicate specifies the correspondence between these physical processes and the primitives of a Post formal system.
 
 ---
 
@@ -707,13 +771,13 @@ These are physical configurations occupying specified symbolic roles.
 
 No additional nonphysical symbols are required.
 
-Under P1's physical reading, the physical configuration functions as the symbol for the Church–Turing Predicate.
+The physical configuration functions as the symbol for the Church–Turing Predicate.
 
 ### Initial Strings (I)
 
 The initial strings correspond to the permitted starting configurations of the physical system.
 
-For the complete physical system, these include the relevant initial physical configuration under its finite presentation.
+For the complete physical system, the initial string represents the concrete initial physical configuration of the universe through its finite presentation.
 
 ### Production Rules (R)
 
@@ -725,15 +789,15 @@ For a time-independent Hamiltonian,
 
 These dynamics physically drive the state transitions mechanically, natively and without human intervention.
 
-Under the uniform production conditions established in the Physical Formal System Predicate, the permitted transitions possess a common finite production presentation.
+The uniform production premise identifies the permitted transitions with their common finite production presentation.
 
 ### Clarification on the Alphabet
 
-The relevant alphabet consists of physical symbol configurations.
+The alphabet consists of physical symbol configurations.
 
 These include spin up and down, polarisation states, discrete energy levels and other physically distinguishable register configurations.
 
-The initial string represents the relevant concrete initial state.
+The initial string represents the concrete initial state.
 
 The production rules represent the physical dynamics governing the permitted transitions.
 
@@ -743,7 +807,7 @@ This is the same physical reading used in P1.
 
 > **Permitted physical transformation = Production step**
 
-Because there is no separate abstract realm under this ontology, the physical symbols are configurations.
+Because there is no separate abstract realm, the physical symbols are configurations.
 
 In Turing's *On Computable Numbers, with an Application to the Entscheidungsproblem*, the machine's transitions are determined by its configuration.
 
@@ -757,7 +821,7 @@ The corresponding physical structure consists of configurations and their transi
 
 ## Physical Production and Formal Derivability
 
-Let E be a faithful encoding of the relevant physical configurations.
+Let E be a faithful encoding of the physical configurations.
 
 The exact correspondence between production steps and physical transitions is
 
@@ -776,7 +840,7 @@ The complete Physical Formal System Predicate is
 >
 > **]**
 
-Derivability in the specified Post-style production system is reachability by rewriting.
+Derivability in the formal production system is reachability by rewriting.
 
 A finite physical sequence
 
@@ -790,7 +854,7 @@ Consequently,
 
 > **Reachable<sub>X</sub>(c) ⇔ Derivable<sub>ℱ</sub>(E(c))**
 
-The rewriting is physically realised through the corresponding physical transitions.
+The rewriting is the physical execution of the corresponding derivation.
 
 No additional nonphysical derivation layer is required.
 
@@ -798,9 +862,9 @@ No additional nonphysical derivation layer is required.
 
 ## Uniform Physical Production
 
-A finite collection of production rules can govern an indefinitely continuing collection of physical transitions.
+A finite collection of production rules governs indefinitely many applications of those rules.
 
-The required uniform production condition is
+The uniform production condition is
 
 > **UniformProduction(X) ⇔**
 >
@@ -824,7 +888,11 @@ Applying the same condition to reality in its totality gives
 >
 > **P2(Ω<sub>h</sub>)**
 
-Under these conditions, reality physically instantiates a formal production system whose derivations correspond exactly to its permitted finite configuration-to-configuration transitions.
+The thesis of P2 is that reality itself physically instantiates this formal production structure.
+
+Its derivations correspond exactly to its permitted finite configuration-to-configuration transitions.
+
+**Reality is a physical formal system.**
 
 ---
 
@@ -832,13 +900,15 @@ Under these conditions, reality physically instantiates a formal production syst
 
 ## The Physical Application of Gödel's Incompleteness Theorems
 
-The universe is examined according to the requirements of Gödel's first and second incompleteness theorems.
+The thesis of P3 is that the universe meets the requirements of Gödel's incompleteness theorems and is therefore a Gödelian system.
 
-From Premises 1 and 2, the closed quantum system possesses a mathematical structure and, under the uniform production conditions, a formal production structure.
+Both the first and second incompleteness theorems are applied to the same physical system.
+
+From Premises 1 and 2, the closed quantum system possesses a mathematical structure and a formal production structure.
 
 Let T denote the corresponding physically realised deductive theory.
 
-The Physical Gödel Incompleteness Predicate establishes the conditions under which that same system is Gödel-incomplete.
+The Physical Gödel Incompleteness Predicate specifies the complete logical requirements of this application.
 
 ---
 
@@ -870,7 +940,9 @@ and
 
 > **PRA ≼ PA**
 
-The Peano-level strength condition is
+The arithmetic-strength claim of this argument is that the physical arithmetic of P1 and its deductive implementation through P2 jointly possess Peano-level strength.
+
+This claim is expressed by
 
 > **PeanoLevel(Ω,T) ⇔**
 >
@@ -878,7 +950,7 @@ The Peano-level strength condition is
 > ∧ PhysicalTheory(Ω,T)  
 > ∧ PA ≼ T
 
-Where the physical arithmetic operations of P1 and their deductive use in P2 establish this condition, the lower arithmetic thresholds follow through transitivity.
+The lower arithmetic thresholds then follow through transitivity.
 
 > **(Q ≼ PA ∧ PA ≼ T) ⇒ Q ≼ T**
 
@@ -900,9 +972,9 @@ The stronger Peano-level condition therefore supplies the relevant lower arithme
 
 The physical laws and initial configurations supply the production structure identified in P2.
 
-The Physical Finite Predicate establishes the conditions under which each individual physical computation and completed derivation proceeds through finite means.
+The Physical Finite Predicate establishes the finiteness of individual physical computations and completed derivations within its domain.
 
-Under the uniform production conditions, the finite production rules can be systematically applied to enumerate the derivable strings.
+The uniform production rules are systematically applied to enumerate the derivable strings.
 
 Let
 
@@ -918,7 +990,7 @@ The complete collection of derivable strings is
 
 Every derivable string possesses a finite derivation and appears at some finite stage.
 
-Where the axioms of T are finitely specified or effectively generated, the axiom set is recursively enumerable.
+The effective-presentation premise identifies the physical laws, initial configurations and permitted inference rules with a finitely specified or effectively generated axiom and rule presentation.
 
 > **Finite(Γ) ⇒ RE(Γ)**
 
@@ -936,7 +1008,7 @@ Consequently,
 
 > **EffectiveTheory(T) ⇒ RE(Thm(T))**
 
-The enumeration of the complete theorem set may continue indefinitely while each individual derivation remains finite.
+The complete enumeration of the theorem set can continue indefinitely while each individual derivation remains finite.
 
 ---
 
@@ -944,7 +1016,7 @@ The enumeration of the complete theorem set may continue indefinitely while each
 
 The consistency argument follows from the Mathematical Totality and Consistency Predicate established in P1, together with the physical formal structure identified in P2.
 
-Under P1, reality constitutes one closed mathematical totality, encompassing every physical system, physical process and interaction between those systems, regardless of whether the totality is finite or infinite.
+Reality constitutes one closed mathematical totality, encompassing every physical system, physical process and interaction between those systems, regardless of whether the totality is finite or infinite.
 
 Let:
 
@@ -975,9 +1047,9 @@ The corresponding negation through De Morgan's laws is
 
 For global compatibility to fail, every physically admissible history would have to violate at least one requirement of the complete collection.
 
-Under P1's physical-role and coverage premises, the actual physical history supplies the common witness for the covered physical requirements.
+P1's physical-role and coverage premises identify the actual physical history as the common witness for the covered physical requirements.
 
-For the corresponding deductive theory T, the common interpretation must satisfy its complete collection of axioms, including its arithmetic axioms.
+The consistency argument extends this interpretation to the complete collection of axioms of T, including its arithmetic axioms.
 
 > **∀A ∈ Γ, v<sub>h∗</sub>(A) = 1**
 
@@ -985,7 +1057,7 @@ This applies collectively throughout the physical totality, including physical p
 
 ### Classical Logic Across the Physical Totality
 
-Under the classical interpretation established in P1, every fully specified physical claim possesses one of two truth values.
+The classical interpretation established in P1 assigns every fully specified physical claim one of two truth values.
 
 > **v<sub>h</sub>(A) ∈ {0,1}**
 
@@ -1023,6 +1095,10 @@ Any additional physical process must remain compatible with the physical require
 
 Let Δ represent the requirements of any additional physical process.
 
+Define
+
+> **W<sub>Γ</sub> = {h ∈ ℋ ∣ ∀A ∈ Γ, v<sub>h</sub>(A) = 1}**
+
 Then
 
 > **W<sub>Γ∪Δ</sub> = W<sub>Γ</sub> ∩ W<sub>Δ</sub>**
@@ -1033,11 +1109,13 @@ This remains true regardless of the number of physical systems, processes or uni
 
 ### Truth-Preserving Physical Derivations
 
-Under P2, the formal system possesses physical configurations, production rules and finite derivations.
+P2 identifies the physical configurations, production rules and finite derivations of the formal system.
 
 Let PreservesTruth(T) mean that every permitted inference rule of T preserves truth under the specified physical interpretation.
 
-If the axioms of T are jointly satisfied within one physical history and every permitted inference preserves truth, then every valid deduction from those axioms remains true within that history.
+The axioms of T are jointly satisfied within the common physical history according to the compatibility premise.
+
+The truth-preservation premise ensures that each permitted inference preserves truth.
 
 By induction on the length of each finite derivation,
 
@@ -1091,7 +1169,7 @@ Consequently,
 
 ### The Principle of Explosion
 
-Under classical logic, the principle of explosion holds.
+In classical logic, the principle of explosion holds.
 
 > **(A ∧ ¬A) → B**
 
@@ -1105,7 +1183,7 @@ Therefore,
 
 > **[(T ⊢ A) ∧ (T ⊢ ¬A)] ⇒ ∀B ∈ Sent(T), T ⊢ B**
 
-Under the established global compatibility and truth-preservation conditions, no such contradiction is derivable.
+Global compatibility and truth-preserving deduction exclude the derivation of such a contradiction.
 
 Since a contradiction has truth value zero in the common physical history, the system cannot derive every sentence.
 
@@ -1135,13 +1213,13 @@ Truth-preserving inference extends that consistency throughout the deductive str
 >
 > **∧ Nontriviality**
 
-**Under the premises established in P1 and the corresponding deductive interpretation of P2, the physically realised formal system T is consistent, satisfying the consistency requirement of Gödel's first and second incompleteness theorems.**
+**The consistency conclusion is that the physically realised formal system T is consistent, satisfying the consistency requirement of Gödel's first and second incompleteness theorems.**
 
 ---
 
 ## Gödel Numbering and the Provability Predicate
 
-The arithmetic resources identified under the Peano-level strength condition permit the effective encoding of finite syntactic configurations.
+Peano-level arithmetic strength supplies the arithmetic resources required for effectively encoding finite syntactic configurations.
 
 Let
 
@@ -1165,7 +1243,7 @@ The physical proof correspondence is
 >
 > **∀A ∈ Sent(T), [T ⊢ A ⇔ PhysProv<sub>Ω,T</sub>(A)]**
 
-The arithmetic encoding provides a means through which the formal system can represent its own finite proof structure.
+The arithmetic encoding supplies the means through which the formal system represents its own finite proof structure.
 
 ---
 
@@ -1183,7 +1261,7 @@ The Diagonal Lemma establishes that for every formula θ(x) with one free variab
 
 > **T ⊢ G ↔ θ(⌜G⌝)**
 
-under the required arithmetic representation of syntax.
+through the arithmetic representation of syntax.
 
 Choosing
 
@@ -1199,7 +1277,7 @@ This sentence expresses its own unprovability within T.
 
 ## The Hilbert–Bernays–Löb Derivability Conditions
 
-The system's internal representation of provability is examined through the following derivability conditions.
+The system's internal representation of provability satisfies the following requirements in the application of Gödel's second incompleteness theorem.
 
 ### D1 — Internalisation of Provability
 
@@ -1234,7 +1312,7 @@ Define
 > ∧ (Q ≼ T)  
 > ∧ Consistent(T)
 
-The arithmetic threshold is inherited through the Peano-level condition.
+The arithmetic threshold is inherited through Peano-level strength.
 
 > **PeanoLevel(Ω,T) ⇒ Q ≼ T**
 
@@ -1246,7 +1324,7 @@ By the Gödel–Rosser theorem,
 
 > **G1Conditions(T) ⇒ G1Incomplete(T)**
 
-Consequently, under these conditions, the physically realised deductive system contains expressible sentences for which neither the sentence nor its negation possesses a valid derivation within T.
+The resulting physical conclusion is that the deductive system contains expressible sentences for which neither the sentence nor its negation possesses a valid derivation within T.
 
 ---
 
@@ -1260,7 +1338,7 @@ Define the internal consistency sentence of T by
 
 > **Con<sub>T</sub> ≡ ¬Prov<sub>T</sub>(⌜⊥⌝)**
 
-The required primitive recursive arithmetic resources are inherited through the Peano-level condition.
+The required primitive recursive arithmetic resources are inherited through Peano-level strength.
 
 > **PeanoLevel(Ω,T) ⇒ PRA ≼ T**
 
@@ -1284,7 +1362,7 @@ Therefore,
 
 > **G2Incomplete(T) ⇔ T ⊬ Con<sub>T</sub>**
 
-Under the physical proof correspondence,
+Through the physical proof correspondence,
 
 > **T ⊬ Con<sub>T</sub> ⇔ ¬PhysProv<sub>Ω,T</sub>(Con<sub>T</sub>)**
 
@@ -1332,9 +1410,9 @@ Therefore,
 
 # Conclusion
 
-Under the complete application conditions of P1–P3, the universe constitutes a closed mathematical system possessing a physically realised formal structure that is consistent and Gödel-incomplete in both the first and second senses.
+My conclusion is that the universe constitutes a closed mathematical and formal system that is physically Gödel-incomplete in both the first and second senses.
 
-The further argument concerning consciousness examines whether the human establishment of consistency requires a capacity external to the mechanical deductive structure while remaining entirely physical.
+The further conclusion of this argument is that consciousness possesses a capacity external to the mechanical deductive structure while remaining entirely physical.
 
 ---
 
@@ -1346,19 +1424,23 @@ Truth here is physical tracking and identity, a physical description configurati
 
 The conclusion describes the same physical configuration-to-configuration structure identified throughout P1–P3.
 
-Under the physical ontology adopted throughout this argument, the mathematical and formal operations are physically instantiated through configurations and their transitions.
+The mathematical and formal operations are physically instantiated through configurations and their transitions.
 
-The mathematical, formal and physical descriptions concern the same underlying processes wherever their corresponding physical roles and formal relationships have been established.
+The mathematical, formal and physical descriptions concern the same underlying processes.
+
+There is no separate abstract formal object floating above the physical structure.
+
+The physical configuration and its mathematical operation are identical under their established physical roles.
 
 The consistency argument follows from the Global Compatibility Predicate established in P1.
 
-The actual physical history supplies the common witness to the joint satisfaction of the covered physical requirements.
+The actual physical history supplies the common witness to the joint satisfaction of the physical requirements.
 
 Classical truth operations exclude contradictory requirements concerning the same fully specified physical case.
 
 Truth-preserving deductions establish consistency throughout the corresponding deductive structure.
 
-The principle of explosion then establishes the relationship between consistency and nontriviality.
+The principle of explosion establishes the relationship between consistency and nontriviality.
 
 > **Compatible(Γ) ∧ PreservesTruth(T) ⇒ Consistent(T)**
 
@@ -1370,15 +1452,15 @@ This relationship supplies the consistency component of P3.
 
 # Regarding Consciousness
 
-The universe is a consistent G2-incomplete formal system under P1–P3.
+The conclusion of P1–P3 is that the universe possesses a consistent G2-incomplete formal structure.
 
 Consistency is established through the Global Compatibility Predicate, the actual physical history of reality, classical truth operations and truth-preserving deductions.
 
 The actual physical history supplies the common witness to the joint satisfaction of the system's requirements.
 
-Consequently, no valid truth-preserving derivation can establish both a sentence and its negation.
+Consequently, no valid truth-preserving derivation establishes both a sentence and its negation.
 
-The consistency of the system is therefore established in the metalanguage, while Gödel's second incompleteness theorem establishes that the system cannot derive its own standard internal consistency sentence through its formal proof rules.
+The consistency argument is carried out in the metalanguage, while Gödel's second incompleteness theorem establishes that the system cannot derive its own standard internal consistency sentence through its formal proof rules.
 
 > **Consistent(T) ∧ (T ⊬ Con<sub>T</sub>)**
 
@@ -1387,7 +1469,7 @@ The consistency of the system is therefore established in the metalanguage, whil
 Let:
 
 - **Ω** = the complete physical totality.
-- **T** = the mechanical deductive structure under consideration.
+- **T** = the mechanical deductive structure.
 - **H** = the human reasoner.
 - **C** = consciousness.
 
@@ -1397,39 +1479,45 @@ The human reasoner is physically situated within reality.
 
 The physical establishment of the consistency argument consequently occurs within physical reality.
 
-The argument concerning consciousness introduces the premise that T exhaustively represents mechanical deductive reasoning, including any mechanical reasoning capable of establishing the consistency of T.
+I maintain that T exhaustively represents mechanical deductive reasoning, including any entirely mechanical reasoning capable of establishing the consistency of T.
 
-Under this premise, if the reasoning establishing the consistency of T were entirely mechanical, it would possess a corresponding valid internal derivation within T.
+This is the exhaustive mechanical correspondence premise of the consciousness argument.
+
+If the reasoning establishing the consistency of T were entirely mechanical, it would possess a corresponding valid internal derivation within T.
 
 > **MechanicalReasoning(H) ∧ Establishes(H,Con<sub>T</sub>)**
 >
 > **⇒ T ⊢ Con<sub>T</sub>**
 
-Yet under G2,
+Yet G2 establishes
 
 > **T ⊬ Con<sub>T</sub>**
 
-Consequently, if the human reasoner establishes the consistency of T and the exhaustive mechanical correspondence holds, the reasoning responsible for that establishment cannot be entirely reducible to the mechanical deductive structure of T.
+The human reasoner establishes the consistency argument through the evaluation of the physical totality, its global compatibility and its truth-preserving deductive structure.
 
-The argument identifies consciousness as the proposed external factor while retaining its physical existence within Ω.
+Given the exhaustive mechanical correspondence premise, the reasoning responsible for that establishment cannot be entirely reducible to the mechanical deductive structure of T.
+
+Something about the reasoner must stand external to that mechanical structure.
+
+I identify that capacity with consciousness.
 
 ---
 
 ## Physicality of Consciousness
 
-Consciousness remains physical under the ontology established throughout this argument.
+Consciousness remains physical.
 
 To cause a physical interaction, a cause must possess the corresponding physical causal capacity.
 
 Conscious experience interacts with the physical processes of the brain and body.
 
-Whether consciousness is entirely mediated through neural networks or involves an underlying physical field, its causal participation in physical interactions places it within physical reality.
+Whether consciousness is mediated through neural networks or involves an underlying physical field, its causal participation in physical interactions places it within physical reality.
 
-The proposed distinction is between physical existence and membership in the mechanical deductive structure governed by Gödel incompleteness.
+The distinction is between physical existence and membership in the mechanical deductive structure governed by Gödel incompleteness.
 
 > **Physical(C) ∧ ExternalTo(C,T)**
 
-The argument therefore proposes that consciousness remains physical while possessing a capacity external to the mechanical structure under consideration.
+Consciousness remains physical while possessing a capacity external to the mechanical structure identified in this argument.
 
 ---
 
@@ -1437,7 +1525,7 @@ The argument therefore proposes that consciousness remains physical while posses
 
 ### C1 — The Gödelian Physical System
 
-The universe possesses a consistent G2-incomplete formal structure under P1–P3.
+The universe possesses a consistent G2-incomplete formal structure, as argued in P1–P3.
 
 > **Consistent(T) ∧ G2Incomplete(T)**
 
@@ -1449,7 +1537,7 @@ The consistency of the universe's deductive system is established through global
 
 ### C3 — Internal Unprovability
 
-By Gödel's second incompleteness theorem, no valid derivation internal to T can establish its own standard consistency sentence.
+By Gödel's second incompleteness theorem, no valid derivation internal to T establishes its own standard consistency sentence.
 
 > **T ⊬ Con<sub>T</sub>**
 
@@ -1457,31 +1545,33 @@ By Gödel's second incompleteness theorem, no valid derivation internal to T can
 
 The establishment of consistency was carried out by a human reasoner physically situated within reality.
 
-Under the premise that every entirely mechanical establishment of that consistency would correspond to an internal derivation within T, something about the reasoning must be external to that mechanical deductive structure.
+Every entirely mechanical establishment of that consistency must correspond to an internal derivation within T, according to the exhaustive mechanical correspondence premise.
+
+Consequently, something about the reasoning must be external to that mechanical deductive structure.
 
 ### C5 — Identification of Consciousness
 
-The argument proposes consciousness as the external factor, drawing upon the unresolved origin and nature of conscious experience.
+I identify consciousness as the external factor.
 
-The identification of consciousness with that external reasoning capacity constitutes a further philosophical premise.
+The unresolved origin and nature of conscious experience motivate this identification.
+
+The consciousness premise identifies the capacity responsible for evaluating and affirming the consistency of the mechanical system with consciousness itself.
 
 ### C6 — Non-Mechanical Reasoning
 
-Suppose the capacity establishing consistency were entirely mechanical.
+Suppose the conscious capacity establishing consistency were entirely mechanical.
 
-Under the exhaustive mechanical correspondence premise,
+By the exhaustive mechanical correspondence premise,
 
 > Mechanical(C) ⇒ T ⊢ Con<sub>T</sub>
 
-However,
+Yet
 
 > T ⊬ Con<sub>T</sub>
 
 By modus tollens,
 
 > **¬Mechanical(C)**
-
-This conclusion follows under the identification and correspondence premises stated above.
 
 ### C7 — Physical Existence
 
@@ -1491,17 +1581,19 @@ Consciousness remains physical through its causal participation in physical real
 
 ### Combined Conclusion
 
-Under C1–C7,
+From C1–C7,
 
 > **Physical(C) ∧ ExternalTo(C,T) ∧ ¬Mechanical(C)**
+
+**Consciousness is physical while possessing a capacity external to the mechanical structure governed by Gödel incompleteness.**
 
 ---
 
 # Informal Philosophical Take on Consciousness
 
-*The following notes express my philosophical interpretation of the argument.*
+*The following notes are informal philosophical observations and are separate from the preceding formal argument.*
 
-My interpretation is that human consciousness possesses a capacity that transcends the mechanical incompleteness described by the preceding predicates.
+Human consciousness transcends the mechanical incompleteness described by the preceding argument.
 
 Consciousness remains strictly physical.
 
@@ -1517,15 +1609,15 @@ Because physical interactions in the brain, whether mediated entirely by neural 
 
 ## Consistency and the Physical Totality
 
-Because P1 makes reality mathematical and P3 identifies its Gödelian structure under the stated conditions, the Diagonal Lemma and its associated substitution function become relevant structural features of the formal system.
+Because P1 makes reality mathematical and P3 identifies its Gödelian structure, the Diagonal Lemma and its associated substitution function are structural features of the formal system.
 
 The substitution function is primitive recursive.
 
-Reality's consistency follows under the Global Compatibility Predicate.
+Reality's consistency follows through the Global Compatibility Predicate.
 
 Every actual physical requirement must be jointly satisfied within the same physical history, including the requirements governing interactions between systems.
 
-Under the classical interpretation established in P1, contradictory requirements concerning the same fully specified physical case cannot both be satisfied.
+Contradictory requirements concerning the same fully specified physical case cannot both be satisfied within one classical physical history.
 
 The actual physical history supplies the common witness to global compatibility.
 
@@ -1537,11 +1629,11 @@ The principle of explosion further establishes that any contradiction would perm
 
 The consistency established through global compatibility therefore also establishes nontriviality.
 
-Yet under Gödel's second incompleteness theorem, the formal system cannot internally derive its own standard consistency sentence.
+Yet Gödel's second incompleteness theorem establishes that the formal system cannot internally derive its own standard consistency sentence.
 
 > **Consistent(T) ∧ (T ⊬ Con<sub>T</sub>)**
 
-My philosophical interpretation is that consciousness supplies the capacity to evaluate the system at the metalevel while remaining physically situated within reality.
+Consciousness supplies the capacity to evaluate the system at the metalevel while remaining physically situated within reality.
 
 ---
 
@@ -1561,7 +1653,7 @@ When the recursed argument reaches zero, the recursion terminates and the base f
 
 The step function H is then applied repeatedly to build every subsequent value of F from that starting value.
 
-My philosophical proposal is that consciousness occupies the structural role of the zero clause.
+Consciousness occupies the zero.
 
 It is the base case.
 
@@ -1569,21 +1661,21 @@ What the base case causes to run is F.
 
 The base case both starts F by supplying the value from which the steps proceed and terminates the recursion by being the point at which recursive evaluation stops.
 
-Within this interpretation, F is reality.
+F is reality.
 
 Structurally, the base case is external to the recursive steps performed by H, yet both are housed within the total architecture of F.
 
-| Primitive Recursion Component | Proposed Physical Interpretation |
+| Primitive Recursion Component | Physical Interpretation |
 |---|---|
 | F | Reality in its totality |
 | G | The base function |
 | H | The mechanical recursive step |
 | 0 | The structural position of the base case |
-| Consciousness | The proposed physical capacity occupying that position |
+| Consciousness | The physical capacity occupying that position |
 
-Consciousness, whose underlying nature remains unresolved in current science, is proposed to occupy the structural position of the base case.
+Consciousness occupies the structural position of the base case.
 
-Within this philosophical interpretation, it supplies the external metalevel required to evaluate the mechanical system.
+It supplies the external metalevel required to evaluate the mechanical system.
 
 It thereby transcends local mechanical incompleteness while remaining entirely physical.
 
@@ -1593,7 +1685,7 @@ Even if it is a field, it is physical.
 
 # My Take After All This
 
-My interpretation is that everything is determined.
+Everything is determined.
 
 That's the beauty of it.
 
