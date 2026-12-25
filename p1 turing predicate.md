@@ -2,7 +2,7 @@
 
 ## Effective methods in naturally occurring quantum processes
 
-**Claim.** The physical transitions of a quantum process perform a Turing-computable mathematical operation when one finite rule lets a person follow those transitions on paper and obtain the same designated result for every allowed input.
+**Claim.** The physical transitions of a quantum process perform a Turing-computable mathematical operation (in the conscious agents reality) when one finite rule lets a person follow those transitions on paper and obtain the same designated result for every allowed input.
 
 The physical configurations carry the symbols. Their physical roles determine what is read, what changes and what counts as the result. The person idealising the process on paper calculates the successive values. They need no apparatus to reproduce the interaction itself.
 
