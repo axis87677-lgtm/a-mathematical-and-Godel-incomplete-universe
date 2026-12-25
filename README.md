@@ -12,6 +12,7 @@ The following predicates provide the detailed mathematical foundations of this a
 - The Mathematical Totality and Consistency Predicate
 - The Physical Formal System Predicate
 - The Physical Gödel Incompleteness Predicate
+- physical conclusion predicate
 
 ---
 
